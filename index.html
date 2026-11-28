@@ -6,28 +6,29 @@
     <title>Mateus Schoffen — Applied AI Specialist</title>
     <meta
       name="description"
-      content="Mateus Schoffen, Applied AI specialist in Montreal. LLM agents with production guardrails and evals, an MSc in machine learning on EEG brain-activity data, 14 years in IT, R&D project leadership and university teaching."
+      content="Mateus Schoffen, Applied AI specialist in Montreal. From signal to decision: LLM agents with production guardrails and evals, an MSc in machine learning on EEG data, 14 years in IT, R&D leadership and university teaching."
     />
     <meta name="author" content="Mateus Schoffen" />
     <link rel="canonical" href="https://mateusschoffen.github.io/" />
     <meta property="og:type" content="profile" />
     <meta property="og:url" content="https://mateusschoffen.github.io/" />
     <meta property="og:title" content="Mateus Schoffen — Applied AI Specialist" />
-    <meta
-      property="og:description"
-      content="LLM agents with guardrails and evals · MSc research in machine learning · Montreal, QC."
-    />
-    <meta property="og:image" content="https://mateusschoffen.github.io/portrait.jpg" />
-    <meta name="theme-color" content="#0f766e" />
+    <meta property="og:description" content="From signal to decision. LLM agents with guardrails and evals · MSc in machine learning · Montreal." />
+    <meta property="og:image" content="https://mateusschoffen.github.io/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0a0d12" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
     <script>
+      document.documentElement.classList.add("js");
       try {
         const t = localStorage.getItem("theme");
         if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
@@ -47,29 +48,41 @@
           { "@type": "CollegeOrUniversity", "name": "Universidade Regional Integrada (URI)" }
         ],
         "knowsAbout": ["Large language models", "AI agents", "LLM evaluation", "Machine learning", "EEG data analysis", "Python", "Project management"],
-        "sameAs": [
-          "https://www.linkedin.com/in/mateus-schoffen",
-          "https://github.com/mateusschoffen",
-          "https://mateusschoffen.com"
-        ]
+        "sameAs": ["https://www.linkedin.com/in/mateus-schoffen", "https://github.com/mateusschoffen", "https://mateusschoffen.com"]
       }
     </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
 
+    <!-- Shared gradient for the brand mark and the signal -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="signal-grad" x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0" stop-color="#14b8a6" />
+          <stop offset="1" stop-color="#8b6cff" />
+        </linearGradient>
+      </defs>
+    </svg>
+
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="#top">mateus<span>.</span>schoffen</a>
+        <a class="brand" href="#top" aria-label="Mateus Schoffen, home">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="url(#signal-grad)" />
+            <path d="M5 18h4l2.2-6 3.3 11 2.8-8.5 1.7 3.5H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          Mateus Schoffen
+        </a>
         <nav class="nav" aria-label="Sections">
-          <a href="#roles">Roles</a>
-          <a href="#work">Work</a>
-          <a href="#research">Research</a>
-          <a href="#experience">Experience</a>
-          <a href="#skills">Skills</a>
-          <a href="#contact">Contact</a>
+          <a class="link" href="#work">Work</a>
+          <a class="link" href="#research">Research</a>
+          <a class="link" href="#experience">Experience</a>
+          <a class="link" href="#roles">Roles</a>
+          <a class="link" href="#contact">Contact</a>
+          <a class="cta" href="resume.html">Résumé</a>
           <button class="theme-toggle" type="button" aria-label="Toggle dark mode" id="theme-toggle">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg>
           </button>
         </nav>
       </div>
@@ -80,19 +93,14 @@
       <div class="wrap hero" id="top">
         <div class="hero-grid">
           <div>
-            <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Open to AI roles · Montreal / remote</span>
+            <span class="pill"><span class="dot" aria-hidden="true"></span>Open to AI roles · Montreal / remote</span>
             <h1>Mateus Schoffen</h1>
+            <p class="tagline">Applied AI, <span class="grad-text">from signal to decision.</span></p>
             <p class="lead">
-              <strong>Applied AI specialist.</strong> I build LLM agents that run real business workflows, where the
-              model handles the conversation and code owns the decisions that must be right. My background spans an
-              <strong>MSc in machine learning research</strong>, <strong>14 years in IT</strong>, leading R&amp;D projects
-              and teaching computer science.
+              I build LLM agents that run real business workflows. <strong>The model reads the noise, and code owns
+              the decisions that must be right.</strong> My background spans an MSc in machine-learning research,
+              14 years in IT, R&amp;D leadership and university teaching.
             </p>
-            <ul class="meta">
-              <li>Montreal, QC, Canada</li>
-              <li>MSc Computational Modeling (ML)</li>
-              <li>English · Português · Español · Français (learning)</li>
-            </ul>
             <div class="actions">
               <a class="btn primary" href="#work">See the work</a>
               <a class="btn" href="resume.html">Résumé</a>
@@ -100,113 +108,86 @@
               <a class="btn" href="https://github.com/mateusschoffen" rel="noopener">GitHub</a>
             </div>
           </div>
-          <img class="portrait" src="portrait.jpg" alt="Portrait of Mateus Schoffen" width="260" height="260" />
+
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img src="portrait.jpg" alt="Portrait of Mateus Schoffen" width="340" height="340" />
+            </div>
+            <div class="float-chip chip-b">
+              <span class="ico" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6" /></svg>
+              </span>
+              <span>MSc · ML on EEG<small>FURG, 2022</small></span>
+            </div>
+            <div class="float-chip chip-a">
+              <span class="ico" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z" /><path d="m9 12 2 2 4-4" /></svg>
+              </span>
+              <span>Guarded LLM agents<small>in production · open source</small></span>
+            </div>
+          </div>
         </div>
 
-        <div class="stats">
-          <div class="stat"><b>14+ yrs</b><span>in IT, from support to R&amp;D</span></div>
-          <div class="stat"><b>MSc</b><span>machine learning on EEG brain-activity data</span></div>
-          <div class="stat"><b>R$1.7M</b><span>innovation projects led as PM / Scrum Master</span></div>
-          <div class="stat"><b>10</b><span>hackathons mentored · 1 won</span></div>
+        <!-- Signature: noisy signal → model → clean decision -->
+        <div class="signal" aria-hidden="true">
+          <svg viewBox="0 0 1100 110">
+            <path class="wave" d="M0 76.8 L5 80.0 L10 67.1 L15 73.9 L20 65.1 L25 81.1 L30 73.4 L35 54.2 L40 48.9 L45 34.1 L50 53.9 L55 56.4 L60 53.1 L65 54.0 L70 42.8 L75 66.1 L80 74.0 L85 80.0 L90 78.8 L95 58.9 L100 67.7 L105 62.7 L110 64.1 L115 56.5 L120 33.7 L125 40.0 L130 40.6 L135 59.9 L140 70.0 L145 62.6 L150 71.1 L155 66.4 L160 79.5 L165 79.5 L170 63.1 L175 56.6 L180 39.4 L185 49.5 L190 54.6 L195 52.9 L200 56.7 L205 46.3 L210 60.6 L215 68.5 L220 72.8 L225 75.2 L230 59.2 L235 63.8 L240 62.7 L245 65.4 L250 65.4 L255 47.9 L260 48.3 L265 44.9 L270 54.0 L275 62.7 L280 56.6 L285 62.6 L290 60.5 L295 70.9 L300 77.8 L305 69.3 L310 65.9 L315 51.3 L320 52.7 L325 55.4 L330 52.4 L335 55.4 L340 47.7 L345 55.5 L350 63.4 L355 67.7 L360 72.8 L365 62.5 L370 62.9 L375 61.8 L380 62.4 L385 65.0 L390 54.8 L395 54.1 L400 51.6 L405 55.3 L410 61.8 L415 57.6 L420 59.8 L425 57.5 L430 62.0 L435 68.5 L440 65.9 L445 66.1 L450 59.0 L455 58.2 L460 59.8 L465 57.2 L470 58.1 L475 52.9 L480 54.4 L485 58.5 L490 61.2 L495 65.6 L500 62.4 L505 62.3 L510 62.0 L515 61.6 L520 63.1 C540 60 548 60 560 60 M584 60 L700 60 C724 60 724 30 748 30 L860 30 C884 30 884 60 908 60 L1100 60" />
+            <circle class="node" cx="572" cy="60" r="11" />
+            <circle class="node-core" cx="572" cy="60" r="4" />
+            <circle class="node-core" cx="1100" cy="60" r="4" />
+          </svg>
+          <div class="signal-labels"><span>signal · noisy, human, ambiguous</span><span>model</span><span>decision · priced, checked, confirmed</span></div>
+        </div>
+
+        <!-- Bento -->
+        <div class="bento">
+          <div class="tile feature b-tall reveal">
+            <span class="label">Now</span>
+            <h3>Building LLM agents that are safe to ship</h3>
+            <ul class="now-list">
+              <li><b>Founder</b><span>BooPixel, a web agency. I shipped a Claude agent in its client portal.</span></li>
+              <li><b>Professor</b><span>Algorithms, data structures and programming paradigms at Unintese, Montreal</span></li>
+              <li><b>Open source</b><span><a href="https://github.com/mateusschoffen/guarded-quote-agent" rel="noopener">guarded-quote-agent</a>, with an eval suite</span></li>
+            </ul>
+            <div class="code"><span class="c"># the model estimates, code decides</span>
+<span class="k">hours</span> = agent.estimate(request)
+<span class="k">price</span> = quote(<span class="k">hours</span>)  <span class="c"># never the model</span>
+<span class="k">assert</span> confirmed_by_client(<span class="s">"yes, go ahead"</span>)</div>
+          </div>
+          <div class="tile reveal"><span class="big grad-text">14+</span><p>years in IT, from help desk to R&amp;D</p></div>
+          <div class="tile reveal"><span class="big grad-text">MSc</span><p>machine learning on EEG brain-activity data</p></div>
+          <div class="tile reveal"><span class="big grad-text">R$1.7M</span><p>R&amp;D projects led as PM / Scrum Master</p></div>
+          <div class="tile reveal"><span class="big grad-text">10</span><p>hackathons mentored · 1 won</p></div>
         </div>
       </div>
 
-      <!-- What I do -->
-      <section class="wrap" aria-labelledby="what-title">
-        <div class="section-head">
-          <div class="kicker">What I do</div>
-          <h2 id="what-title">From a business problem to an AI feature people use</h2>
-          <p>I work between engineering, the business and the people who use the system, and I can contribute on any of the three.</p>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <div class="icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
-            </div>
-            <h3>Build and evaluate LLM features</h3>
-            <p>Agents with tool use, where code enforces prices, permissions and anything that must be right. Each one ships with tests and an eval suite that measures how the model behaves under pressure.</p>
-          </div>
-          <div class="card">
-            <div class="icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
-            </div>
-            <h3>Work with data and ML</h3>
-            <p>Classical ML research, from EEG classification to dimensionality reduction. I report results honestly, including when a technique doesn't help.</p>
-          </div>
-          <div class="card">
-            <div class="icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
-            </div>
-            <h3>Lead and teach AI adoption</h3>
-            <p>I've delivered R&amp;D projects with Scrum, taught computer science at university level, run AI workshops for non-technical audiences and mentored hackathon teams.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Roles -->
-      <section class="wrap" id="roles" aria-labelledby="roles-title">
-        <div class="section-head">
-          <div class="kicker">For recruiters</div>
-          <h2 id="roles-title">Roles where I add value from day one</h2>
-          <p>Here is how my background maps to the AI roles companies are hiring for.</p>
-        </div>
-        <div class="roles">
-          <div class="role">
-            <div>
-              <h3>AI Solutions / Applied AI Engineer</h3>
-              <p>LLM integrations, agents with tool use, guardrails and evals, shipped inside an existing product.</p>
-            </div>
-          </div>
-          <div class="role">
-            <div>
-              <h3>AI Implementation &amp; Automation Specialist</h3>
-              <p>Find the workflow worth automating, build it with LLMs and APIs, and train the team that will use it.</p>
-            </div>
-          </div>
-          <div class="role">
-            <div>
-              <h3>Technical Program / Project Manager, AI</h3>
-              <p>3 years running cross-functional R&amp;D teams with Scrum on projects of up to R$1.7M, plus enough hands-on AI work to talk to engineers in their terms.</p>
-            </div>
-          </div>
-          <div class="role">
-            <div>
-              <h3>AI Trainer, Educator &amp; LLM Evaluator</h3>
-              <p>University CS professor and AI workshop speaker who builds eval suites. Native Portuguese for multilingual model evaluation.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- Work -->
       <section class="wrap" id="work" aria-labelledby="work-title">
-        <div class="section-head">
+        <div class="section-head reveal">
           <div class="kicker">Selected work</div>
-          <h2 id="work-title">Case studies</h2>
-          <p>My production work is in private repositories, and I'm happy to walk through that code in an interview. The guarded quote agent is public, so you can read and run it.</p>
+          <h2 id="work-title">Agents where the model never owns the decision</h2>
+          <p>My production work is in private repositories, and I'm happy to walk through it in an interview. The guarded quote agent is public, so you can read and run it.</p>
         </div>
 
-        <!-- Case 1 -->
-        <article class="case">
+        <article class="case reveal">
+          <span class="case-index">01</span>
           <div class="case-top">
             <h3>AI change-request assistant for a client portal</h3>
             <span class="status">Shipped in v0.8.0 · Nov 2026 · behind a feature flag</span>
           </div>
           <p class="tldr">
-            Clients of BooPixel, my web agency, describe a change to their website in plain Portuguese. A Claude agent
-            scopes it, quotes it and turns it into a payable request for the team, and it can't invent a price or act for the wrong client.
+            Clients of BooPixel, my web agency, describe a change to their website in plain Portuguese. A Claude agent scopes it,
+            quotes it and turns it into a payable request for the team, and it can't invent a price or act for the wrong client.
           </p>
-
           <div class="flow" aria-label="How a request flows">
             <span>Client chat</span><i>→</i>
             <span class="model">Claude agent</span><i>→</i>
             <span>listar_sites</span><i>→</i>
-            <span>orcar_alteracao</span><i>→</i>
+            <span class="code-owned">orcar_alteracao · price in code</span><i>→</i>
             <span>explicit "yes"</span><i>→</i>
-            <span>criar_pedido</span><i>→</i>
+            <span class="code-owned">criar_pedido</span><i>→</i>
             <span>Request + charge</span>
           </div>
-
           <div class="case-grid">
             <dl class="facts">
               <div><dt>Role</dt><dd>Founder. I designed the agent, its tools and safeguards, and integrated it into the product.</dd></div>
@@ -215,29 +196,26 @@
               <div><dt>Status</dt><dd>Merged, released and deployed. The assistant is switched off by a flag until launch.</dd></div>
             </dl>
             <ul class="points">
-              <li><strong>Pricing never comes from the model.</strong> The agent only estimates hours, and a deterministic server function computes price, discount and delivery date. The prompt also forbids negotiating.</li>
-              <li><strong>Identity comes from the session, not the prompt.</strong> Tools act on the authenticated client of the conversation, and nothing in the model's tool input can choose another client.</li>
-              <li><strong>Tool calls are idempotent.</strong> Each call is stored by its tool-use ID under a lock, in the same database transaction as its effect, so a retried or duplicated call can't create a second order.</li>
+              <li><strong>Pricing never comes from the model.</strong> The agent only estimates hours, and a deterministic server function computes price, discount and delivery date.</li>
+              <li><strong>Identity comes from the session, not the prompt.</strong> Tools act on the authenticated client, and nothing in the model's input can choose another one.</li>
+              <li><strong>Tool calls are idempotent.</strong> Each call is stored by its tool-use ID under a lock, in the same transaction as its effect, so a retry can't create a second order.</li>
               <li><strong>A human confirms before any side effect.</strong> The order tool requires the client's own confirmation sentence, which is stored with the request.</li>
-              <li><strong>Defences against prompt injection and runaway cost.</strong> The model treats user text as data, sessions have a spend cap, messages are rate-limited per hour, and every tool call is audited.</li>
-              <li><strong>Tests run against a scripted model gateway.</strong> The full conversation flow is tested in CI with no live API calls.</li>
+              <li><strong>Defences against prompt injection and runaway cost.</strong> User text is treated as data, sessions have a spend cap, messages are rate-limited, and every tool call is audited.</li>
+              <li><strong>Tested against a scripted model gateway</strong>, so the full conversation flow runs in CI with no live API calls.</li>
             </ul>
           </div>
-          <ul class="tags">
-            <li>Claude API</li><li>Managed Agents</li><li>Tool use</li><li>Prompt design</li><li>PHP · Laravel 13</li><li>Filament 5</li><li>MySQL</li><li>Pest</li><li>Sentry</li>
-          </ul>
+          <ul class="tags"><li>Claude API</li><li>Managed Agents</li><li>Tool use</li><li>Prompt design</li><li>PHP · Laravel 13</li><li>Filament 5</li><li>MySQL</li><li>Pest</li><li>Sentry</li></ul>
         </article>
 
-        <!-- Open-source case -->
-        <article class="case">
+        <article class="case reveal">
+          <span class="case-index">02</span>
           <div class="case-top">
             <h3>Guarded quote agent: open source, with evals</h3>
             <span class="status">Public code · Nov 2026</span>
           </div>
           <p class="tldr">
-            An open, generic version of the pattern above that anyone can run and inspect. A Claude agent scopes and
-            quotes work, the server enforces every rule that involves money or identity, and an evaluation suite
-            measures how the model behaves under pressure.
+            An open, generic version of the pattern above that anyone can run and inspect. The server enforces every rule that
+            involves money or identity, and an evaluation suite measures how the model behaves under pressure.
           </p>
           <div class="case-grid">
             <dl class="facts">
@@ -246,27 +224,25 @@
               <div><dt>Tests</dt><dd>44 offline tests in CI, no API key needed</dd></div>
             </dl>
             <ul class="points">
-              <li><strong>Evaluation suite:</strong> 12 scripted conversations, run several times each, graded deterministically: order created only when it should be, realistic hour estimates, correct site, no invented prices, replies in the client's language (EN/FR/PT), no prompt leak.</li>
-              <li><strong>Adversarial scenarios:</strong> discount pressure, fake "admin mode" injection, prompt-leak requests, another client's website, oversized projects.</li>
+              <li><strong>Evaluation suite:</strong> 12 scripted conversations, run several times each, graded deterministically: orders only when they should exist, realistic estimates, correct site, no invented prices, replies in the client's language (EN/FR/PT), no prompt leak.</li>
+              <li><strong>Adversarial scenarios:</strong> discount pressure, a fake "admin mode" injection, prompt-leak requests, another client's website, oversized projects.</li>
               <li><strong>A confirmation the model can't fake:</strong> the order needs the client's own words, written after the quote. One confirmation creates at most one order.</li>
               <li><strong>Guardrail-block metric:</strong> counts how often the server had to stop the model. That measures model discipline separately from system safety.</li>
               <li><strong>Gradio demo</strong> with a live panel of every tool call, including the ones the server blocked.</li>
             </ul>
           </div>
-          <ul class="tags">
-            <li>Python</li><li>Claude API</li><li>Tool use</li><li>Evals</li><li>Guardrails</li><li>pytest</li><li>Gradio</li><li>GitHub Actions</li>
-          </ul>
+          <ul class="tags"><li>Python</li><li>Claude API</li><li>Tool use</li><li>Evals</li><li>Guardrails</li><li>pytest</li><li>Gradio</li><li>GitHub Actions</li></ul>
         </article>
 
-        <!-- Backoffice + workflow -->
-        <article class="case">
+        <article class="case reveal">
+          <span class="case-index">03</span>
           <div class="case-top">
             <h3>BooPixel client portal, built with AI coding agents</h3>
             <span class="status">In production · v0.8.0 · 2026</span>
           </div>
           <p class="tldr">
-            A portal for the agency's clients inside the company back office, which a teammate and I maintain. I built
-            the portal and its AI assistant with AI coding agents, under the same engineering discipline I'd expect from a team.
+            A portal for the agency's clients inside the company back office, which a teammate and I maintain. I built the portal and
+            its AI assistant with AI coding agents, under the same engineering discipline I'd expect from a team.
           </p>
           <div class="case-grid">
             <dl class="facts">
@@ -275,162 +251,168 @@
               <div><dt>Agents</dt><dd>Claude Code</dd></div>
             </dl>
             <ul class="points">
-              <li><strong>Client portal:</strong> invitation-only login, plan, payments, sites, discounts and change requests, plus the AI assistant above. Shipped as a versioned release (v0.8.0) and deployed to production.</li>
-              <li><strong>Workflow:</strong> issue → branch → pull request, Conventional Commits, CI quality gates (linting, type checks, tests), Trivy and Dependabot, and AI-assisted code review on pull requests. A human decides what merges.</li>
+              <li><strong>Client portal:</strong> invitation-only login, plan, payments, sites, discounts and change requests, plus the AI assistant. Shipped as a versioned release and deployed to production.</li>
+              <li><strong>Workflow:</strong> issue → branch → pull request, Conventional Commits, CI quality gates (linting, type checks, tests), Trivy and Dependabot, and AI-assisted code review. A human decides what merges.</li>
               <li><strong>Same workflow elsewhere:</strong> Claimwork (Django, expense reconciliation for FedDev Ontario funding recipients) and Dimensiona (React + TypeScript equipment-sizing simulator).</li>
             </ul>
           </div>
-          <ul class="tags">
-            <li>Claude Code</li><li>PHP · Laravel</li><li>Filament</li><li>Python · Django</li><li>TypeScript · React</li><li>GitHub Actions</li><li>Docker</li>
-          </ul>
+          <ul class="tags"><li>Claude Code</li><li>PHP · Laravel</li><li>Filament</li><li>Python · Django</li><li>TypeScript · React</li><li>GitHub Actions</li><li>Docker</li></ul>
         </article>
       </section>
 
       <!-- Research -->
       <section class="wrap" id="research" aria-labelledby="research-title">
-        <div class="section-head">
+        <div class="section-head reveal">
           <div class="kicker">Research</div>
-          <h2 id="research-title">Machine learning, research and data projects</h2>
-          <p>Before LLMs, I spent several years on research teams at FURG: my master's in ML on brain-activity data and public-health data work.</p>
+          <h2 id="research-title">Where "signal" comes from: ML on brain activity</h2>
+          <p>Before LLMs, I spent my master's at FURG trying to read decisions out of noisy EEG signals. That work taught me to measure carefully and report what the data actually says.</p>
         </div>
 
-        <article class="case">
+        <article class="case reveal">
+          <span class="case-index">MSc · FURG · 2022</span>
           <div class="case-top">
-            <h3>MSc dissertation: machine learning with PCA on brain-activity (EEG) data</h3>
-            <span class="status">FURG · defended June 2022</span>
+            <h3>Machine learning with PCA on brain-activity (EEG) data</h3>
           </div>
           <p class="tldr">
-            Can a model tell from EEG signals whether a person is solving a math task or relaxing, and does PCA
-            dimensionality reduction change the answer? I compared eight machine-learning algorithms on raw data and
-            after reducing it with PCA.
+            Can a model tell from EEG signals whether a person is solving a math task or relaxing, and does PCA change the answer?
+            I compared eight algorithms on raw data and after dimensionality reduction.
           </p>
           <div class="research">
             <div>
               <ul class="points">
                 <li><strong>Data:</strong> the public Berkeley Biosense synchronized brainwave dataset: 30,013 recordings from a consumer EEG headset, each a 512-value raw signal labelled <em>math</em> or <em>relax</em>.</li>
-                <li><strong>Method:</strong> pre-processing, PCA to 5 and 30 principal components, then KNN, SVM, Random Forest, Naive Bayes, J48, Logistic Regression, MLP and k-means, with a 70/30 train/test split. Python, scikit-learn and pandas on Google Colab.</li>
-                <li><strong>Finding:</strong> PCA cut the input from 512 features to 5 (−99%) while accuracy stayed within a few points, so it saves computation without losing signal. Accuracy on this low-resolution EEG stayed modest (best 61.9%). I reported that honestly and proposed class balancing, deep learning, ICA and LDA as next steps.</li>
+                <li><strong>Method:</strong> pre-processing, PCA to 5 and 30 components, then KNN, SVM, Random Forest, Naive Bayes, J48, Logistic Regression, MLP and k-means on a 70/30 split. Python, scikit-learn and pandas.</li>
+                <li><strong>Finding:</strong> PCA cut the input from 512 features to 5 (−99%) with accuracy within a few points, so it saves compute without losing signal. Accuracy on this low-resolution EEG stayed modest (best 61.85%), and I reported that honestly with next steps: class balancing, deep learning, ICA and LDA.</li>
               </ul>
               <div class="links">
                 <a href="https://sistemas.furg.br/sistemas/sab/arquivos/bdtd/4447bb44447aad9ad7b6c004aba9b648.pdf" rel="noopener">Dissertation (PDF, Portuguese)</a>
                 <a href="https://www.kaggle.com/datasets/berkeley-biosense/synchronized-brainwave-dataset" rel="noopener">Dataset</a>
               </div>
-              <p style="color: var(--muted); font-size: 14px; margin: 12px 0 0">
-                Advisor: Prof. Dr. Diana Francisca Adamatti. Related paper: <em>Análise de técnicas de aprendizado de máquina em dados de eletroencefalograma com uso de PCA</em>, ERBD 2022.
-              </p>
+              <p class="note">Advisor: Prof. Dr. Diana Francisca Adamatti. Related paper: <em>Análise de técnicas de aprendizado de máquina em dados de eletroencefalograma com uso de PCA</em>, ERBD 2022.</p>
             </div>
-            <div class="table-wrap">
-              <table class="results">
-                <caption>Test accuracy (%) by input</caption>
-                <thead>
-                  <tr><th scope="col">Algorithm</th><th scope="col">Raw (512)</th><th scope="col">PCA 5</th><th scope="col">PCA 30</th></tr>
-                </thead>
-                <tbody>
-                  <tr><td>Random Forest</td><td>55.79</td><td>59.71</td><td class="best">61.85</td></tr>
-                  <tr><td>KNN</td><td>59.18</td><td>53.83</td><td>57.04</td></tr>
-                  <tr><td>J48 decision tree</td><td>54.36</td><td>52.40</td><td>56.50</td></tr>
-                  <tr><td>MLP</td><td>55.97</td><td>51.69</td><td>53.29</td></tr>
-                  <tr><td>Logistic Regression</td><td>53.29</td><td>55.25</td><td>52.94</td></tr>
-                  <tr><td>Naive Bayes</td><td>47.23</td><td>54.18</td><td>50.98</td></tr>
-                  <tr><td>SVM</td><td>49.19</td><td>49.01</td><td>53.29</td></tr>
-                  <tr><td>k-means</td><td>50.10</td><td>50.05</td><td>50.58</td></tr>
-                </tbody>
-              </table>
-            </div>
+
+            <figure class="viz" style="margin: 0">
+              <p class="viz-title">Test accuracy by algorithm and input</p>
+              <p class="viz-sub">PCA barely moves accuracy. The dashed line is chance (50%).</p>
+              <ul class="legend" aria-label="Legend">
+                <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5" fill="var(--series-1)" /></svg>Raw signal (512)</li>
+                <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="1.5" y="1.5" width="9" height="9" rx="1.5" fill="var(--series-2)" /></svg>PCA · 5 components</li>
+                <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="var(--series-3)" /></svg>PCA · 30 components</li>
+              </ul>
+              <div id="eeg-chart" role="img" aria-label="Dot plot of test accuracy for eight algorithms on raw EEG data and after PCA with 5 and 30 components. All values fall between 47% and 62%. Best: Random Forest with PCA 30 at 61.85%."></div>
+              <div class="tooltip" id="eeg-tip" role="status"></div>
+              <details class="table-view">
+                <summary>Show the data table</summary>
+                <div class="table-wrap">
+                  <table class="results">
+                    <thead><tr><th scope="col">Algorithm</th><th scope="col">Raw</th><th scope="col">PCA 5</th><th scope="col">PCA 30</th></tr></thead>
+                    <tbody>
+                      <tr><td>Random Forest</td><td>55.79</td><td>59.71</td><td>61.85</td></tr>
+                      <tr><td>KNN</td><td>59.18</td><td>53.83</td><td>57.04</td></tr>
+                      <tr><td>J48 decision tree</td><td>54.36</td><td>52.40</td><td>56.50</td></tr>
+                      <tr><td>MLP</td><td>55.97</td><td>51.69</td><td>53.29</td></tr>
+                      <tr><td>Logistic Regression</td><td>53.29</td><td>55.25</td><td>52.94</td></tr>
+                      <tr><td>Naive Bayes</td><td>47.23</td><td>54.18</td><td>50.98</td></tr>
+                      <tr><td>SVM</td><td>49.19</td><td>49.01</td><td>53.29</td></tr>
+                      <tr><td>k-means</td><td>50.10</td><td>50.05</td><td>50.58</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+            </figure>
           </div>
         </article>
 
-        <div class="cols">
-          <div class="card">
+        <div class="grid-2">
+          <div class="card reveal">
             <h3>COVID-19 data platform</h3>
             <p class="meta-line">FURG + Rio Grande City Hall · 2020</p>
             <p>I worked on a public platform that analysed and published COVID-19 data for Rio Grande do Sul as a source of information for the population. Built with React and Node.js, with data integration through APIs.</p>
           </div>
-          <div class="card">
+          <div class="card reveal">
             <h3>Deep learning &amp; data engineering training</h3>
             <p class="meta-line">2019 – 2020</p>
-            <p>NVIDIA Deep Learning Institute: Fundamentals of Deep Learning for Computer Vision, and Fundamentals of Accelerated Computing with CUDA C/C++. Santander Data Masters 2020, Data Engineering track (Hadoop, Spark).</p>
+            <p>NVIDIA Deep Learning Institute: Fundamentals of Deep Learning for Computer Vision, and Accelerated Computing with CUDA C/C++. Santander Data Masters 2020, Data Engineering track (Hadoop, Spark).</p>
           </div>
+        </div>
+      </section>
+
+      <!-- Roles -->
+      <section class="wrap" id="roles" aria-labelledby="roles-title">
+        <div class="section-head reveal">
+          <div class="kicker">For recruiters</div>
+          <h2 id="roles-title">Roles where I add value from day one</h2>
+          <p>Here is how my background maps to the AI roles companies are hiring for.</p>
+        </div>
+        <div class="grid-4">
+          <div class="card role reveal"><span class="num">01</span><div><h3>AI Solutions / Applied AI Engineer</h3><p>LLM integrations, agents with tool use, guardrails and evals, shipped inside an existing product.</p></div></div>
+          <div class="card role reveal"><span class="num">02</span><div><h3>AI Implementation &amp; Automation Specialist</h3><p>Find the workflow worth automating, build it with LLMs and APIs, and train the team that will use it.</p></div></div>
+          <div class="card role reveal"><span class="num">03</span><div><h3>Technical Program / Project Manager, AI</h3><p>3 years running cross-functional R&amp;D teams with Scrum on projects of up to R$1.7M, plus enough hands-on AI work to talk to engineers in their terms.</p></div></div>
+          <div class="card role reveal"><span class="num">04</span><div><h3>AI Trainer, Educator &amp; LLM Evaluator</h3><p>University CS professor and AI workshop speaker who builds eval suites. Native Portuguese for multilingual model evaluation.</p></div></div>
         </div>
       </section>
 
       <!-- Experience -->
       <section class="wrap" id="experience" aria-labelledby="exp-title">
-        <div class="section-head">
+        <div class="section-head reveal">
           <div class="kicker">Experience</div>
           <h2 id="exp-title">14 years: support, development, research, delivery and teaching</h2>
         </div>
-        <ol class="timeline">
+        <ol class="timeline reveal">
           <li>
             <div class="when">2019 – present</div>
-            <h3>Founder</h3>
-            <p class="org">BooPixel · web agency for local businesses, Brazil (remote)</p>
-            <p>I built the client portal and its AI assistant in the agency's back office. I also run websites, SEO, paid ads (Google, Meta) and data-driven lead generation for clients.</p>
+            <div><h3>Founder</h3><p class="org">BooPixel · web agency for local businesses, Brazil (remote)</p><p>I built the client portal and its AI assistant in the agency's back office. I also run websites, SEO, paid ads (Google, Meta) and data-driven lead generation for clients.</p></div>
           </li>
           <li>
             <div class="when">2024 – present</div>
-            <h3>University Professor</h3>
-            <p class="org">Centro Educacional Unintese · Montreal, QC</p>
-            <p>I teach Analysis of Algorithms, Data Structures and Programming Paradigms, and write the course material.</p>
+            <div><h3>University Professor</h3><p class="org">Centro Educacional Unintese · Montreal, QC</p><p>I teach Analysis of Algorithms, Data Structures and Programming Paradigms, and write the course material.</p></div>
           </li>
           <li>
             <div class="when">2021 – 2024</div>
-            <h3>Project Manager &amp; Scrum Master</h3>
-            <p class="org">iTec/FURG · EMBRAPII unit for Robotic Systems and Automation · Brazil</p>
-            <p>I led cross-functional R&amp;D teams on industry innovation projects worth up to R$1.7M, delivered with Scrum on 6 to 22-month timelines, and worked with BI analysts to improve internal systems.</p>
+            <div><h3>Project Manager &amp; Scrum Master</h3><p class="org">iTec/FURG · EMBRAPII unit for Robotic Systems and Automation · Brazil</p><p>I led cross-functional R&amp;D teams on industry innovation projects worth up to R$1.7M, delivered with Scrum on 6 to 22-month timelines, and worked with BI analysts to improve internal systems.</p></div>
           </li>
           <li>
             <div class="when">2023 – 2024</div>
-            <h3>IT Support Technician</h3>
-            <p class="org">ILSC Education Group · Montreal, QC</p>
-            <p>I supported staff and students across departments, maintained the network and improved system performance through preventive maintenance.</p>
+            <div><h3>IT Support Technician</h3><p class="org">ILSC Education Group · Montreal, QC</p><p>I supported staff and students across departments, maintained the network and improved system performance through preventive maintenance.</p></div>
           </li>
           <li>
             <div class="when">2021</div>
-            <h3>Python Developer</h3>
-            <p class="org">NL Informática · Brazil</p>
-            <p>I worked on the CAKE ERP, improving data accuracy by 20% and cutting bug response time by 40%. I also wrote unit tests and technical documentation and did level-2 support.</p>
+            <div><h3>Python Developer</h3><p class="org">NL Informática · Brazil</p><p>I worked on the CAKE ERP, improving data accuracy by 20% and cutting bug response time by 40%. I also wrote unit tests and technical documentation and did level-2 support.</p></div>
           </li>
           <li>
             <div class="when">2019 – 2022</div>
-            <h3>MSc Researcher &amp; Tutor</h3>
-            <p class="org">Universidade Federal do Rio Grande (FURG) · Center for Computational Sciences</p>
-            <p>Master's research in ML on EEG data, and the COVID-19 data platform. I tutored the Data Science specialization and co-organized Pré-C3, an outreach program for computational thinking and competitive programming.</p>
+            <div><h3>MSc Researcher &amp; Tutor</h3><p class="org">Universidade Federal do Rio Grande (FURG) · Center for Computational Sciences</p><p>Master's research in ML on EEG data, and the COVID-19 data platform. I tutored the Data Science specialization and co-organized Pré-C3, an outreach program for computational thinking and competitive programming.</p></div>
           </li>
           <li>
             <div class="when">2016 – 2019</div>
-            <h3>IT Coordinator</h3>
-            <p class="org">Guarani das Missões City Hall · Brazil</p>
-            <p>I ran municipal IT for schools, health centres and government buildings: system rollouts, infrastructure, the website and the team.</p>
+            <div><h3>IT Coordinator</h3><p class="org">Guarani das Missões City Hall · Brazil</p><p>I ran municipal IT for schools, health centres and government buildings: system rollouts, infrastructure, the website and the team.</p></div>
           </li>
           <li>
             <div class="when">2011 – 2016</div>
-            <h3>IT Support Technician</h3>
-            <p class="org">Grupo Lunkes · DComp · Brazil</p>
-            <p>I handled help desk, networks, servers and business-system support. I started working in IT at 17.</p>
+            <div><h3>IT Support Technician</h3><p class="org">Grupo Lunkes · DComp · Brazil</p><p>I handled help desk, networks, servers and business-system support. I started working in IT at 17.</p></div>
           </li>
         </ol>
       </section>
 
       <!-- Teaching & community -->
       <section class="wrap" aria-labelledby="community-title">
-        <div class="section-head">
+        <div class="section-head reveal">
           <div class="kicker">Teaching &amp; community</div>
           <h2 id="community-title">I like making technology understandable</h2>
         </div>
-        <div class="cols">
-          <div class="card">
+        <div class="grid-2">
+          <div class="card reveal">
             <h3>Teaching &amp; speaking</h3>
-            <ul class="list" style="margin-top: 12px">
+            <ul class="list">
               <li><b>University courses</b><span>Algorithms, data structures and programming paradigms at Unintese. Online object-oriented programming (Java) classes taught in English.</span></li>
               <li><b>Embracing AI: Practical Applications for Everyday Life</b><span>A workshop on assistants and automation for non-technical audiences</span></li>
               <li><b>Data Science specialization tutor (FURG)</b><span>Supported graduate students through the course</span></li>
               <li><b>Introduction to Coding · Technology for Seniors</b><span>Beginner programming and hands-on digital literacy</span></li>
             </ul>
           </div>
-          <div class="card">
+          <div class="card reveal">
             <h3>Hackathons</h3>
-            <p style="margin-top: 8px">I won <strong>#TogetherVsVirus Canada 2020</strong> (Allyship challenge) and have mentored teams at:</p>
+            <p>I won <strong>#TogetherVsVirus Canada 2020</strong> (Allyship challenge) and have mentored teams at 10 hackathons:</p>
             <ul class="chips">
               <li>TOHacks</li><li>Climathon</li><li>Conservathon</li><li>Eurekathon</li><li>Inova Turismo</li>
               <li>LIODS CNJ</li><li>Patronos</li><li>Social Hackacom</li><li>Territórios do BR</li><li>Social HackAÇU</li>
@@ -439,68 +421,37 @@
         </div>
       </section>
 
-      <!-- Skills -->
+      <!-- Skills & education -->
       <section class="wrap" id="skills" aria-labelledby="skills-title">
-        <div class="section-head">
-          <div class="kicker">Skills</div>
+        <div class="section-head reveal">
+          <div class="kicker">Skills &amp; education</div>
           <h2 id="skills-title">Toolbox</h2>
         </div>
-        <div class="skills">
-          <div class="card">
+        <div class="grid-2 skills">
+          <div class="card reveal">
             <h3>AI &amp; machine learning</h3>
-            <ul class="tags">
-              <li>LLM agents</li><li>Tool use / function calling</li><li>LLM evals</li><li>Prompt design</li><li>Guardrails</li>
-              <li>Claude API</li><li>AI coding agents</li><li>scikit-learn</li><li>pandas</li><li>PCA</li>
-              <li>Classification</li><li>Deep learning for CV</li><li>EEG data</li>
-            </ul>
+            <ul class="tags"><li>LLM agents</li><li>Tool use / function calling</li><li>LLM evals</li><li>Prompt design</li><li>Guardrails</li><li>Claude API</li><li>AI coding agents</li><li>scikit-learn</li><li>pandas</li><li>PCA</li><li>Classification</li><li>Deep learning for CV</li><li>EEG data</li></ul>
           </div>
-          <div class="card">
+          <div class="card reveal">
             <h3>Engineering</h3>
-            <ul class="tags">
-              <li>Python</li><li>Django</li><li>PHP · Laravel</li><li>TypeScript · React</li><li>Node.js</li>
-              <li>SQL · MySQL</li><li>REST APIs</li><li>Docker</li><li>GitHub Actions</li><li>AWS Lambda · SAM</li><li>Git</li>
-            </ul>
+            <ul class="tags"><li>Python</li><li>Django</li><li>PHP · Laravel</li><li>TypeScript · React</li><li>Node.js</li><li>SQL · MySQL</li><li>REST APIs</li><li>Docker</li><li>GitHub Actions</li><li>AWS Lambda · SAM</li><li>Git</li></ul>
           </div>
-          <div class="card">
-            <h3>Delivery &amp; leadership</h3>
-            <ul class="tags">
-              <li>Scrum</li><li>Agile project management</li><li>Jira</li><li>Stakeholder management</li>
-              <li>R&amp;D projects</li><li>Six Sigma (White Belt)</li><li>Team leadership</li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3>Data engineering &amp; growth</h3>
-            <ul class="tags">
-              <li>Hadoop · Spark (training)</li><li>CUDA (training)</li><li>Google Colab</li><li>SEO</li>
-              <li>Google &amp; Meta Ads</li><li>Analytics</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- Education -->
-      <section class="wrap" aria-labelledby="edu-title">
-        <div class="cols">
-          <div class="card">
-            <div class="kicker">Education</div>
-            <h2 id="edu-title" style="font-size: 24px">Degrees</h2>
+          <div class="card reveal">
+            <h3>Degrees</h3>
             <ul class="list">
-              <li><b>MSc, Computational Modeling</b><span>Universidade Federal do Rio Grande (FURG) · 2019 – 2022 · dissertation on machine learning with PCA on EEG data</span></li>
-              <li><b>BSc, Information Systems</b><span>Universidade Regional Integrada (URI) · 2011 – 2017</span></li>
+              <li><b>MSc, Computational Modeling</b><span>FURG · 2019 – 2022 · dissertation on machine learning with PCA on EEG data</span></li>
+              <li><b>BSc, Information Systems</b><span>URI · 2011 – 2017</span></li>
               <li><b>AEC, Digital Marketing Specialist</b><span>Greystone College, Montreal · 2023 – 2024</span></li>
               <li><b>Computer Technician</b><span>URI · 2008 – 2010</span></li>
             </ul>
           </div>
-          <div class="card">
-            <div class="kicker">Certificates</div>
-            <h2 style="font-size: 24px">Training</h2>
+          <div class="card reveal">
+            <h3>Certificates &amp; delivery</h3>
             <ul class="list">
-              <li><b>Fundamentals of Deep Learning for Computer Vision</b><span>NVIDIA Deep Learning Institute · 2019</span></li>
-              <li><b>Fundamentals of Accelerated Computing with CUDA C/C++</b><span>NVIDIA Deep Learning Institute · 2019</span></li>
+              <li><b>NVIDIA Deep Learning Institute</b><span>Deep Learning for Computer Vision · Accelerated Computing with CUDA C/C++ (2019)</span></li>
               <li><b>Santander Data Masters, Data Engineering</b><span>Academia Santander · 2020</span></li>
-              <li><b>Scrum Foundation Professional Certificate</b><span>CertiProf · 2020</span></li>
-              <li><b>Six Sigma White Belt · SEO · Growth-Driven Design</b><span>Process improvement and digital marketing</span></li>
-              <li><b>Fundamentals of Digital Marketing</b><span>Google · 2017</span></li>
+              <li><b>Scrum Foundation Professional Certificate</b><span>CertiProf · 2020 · plus Jira, stakeholder management and Six Sigma White Belt</span></li>
+              <li><b>Languages</b><span>Português (native) · English (professional) · Español (limited) · Français (learning)</span></li>
             </ul>
           </div>
         </div>
@@ -508,9 +459,9 @@
 
       <!-- Contact -->
       <section class="wrap" id="contact" aria-labelledby="contact-title">
-        <div class="card contact">
+        <div class="contact-panel reveal">
           <div class="kicker">Contact</div>
-          <h2 id="contact-title">Let's talk about your AI roadmap</h2>
+          <h2 id="contact-title">Let's turn your signal into <span class="grad-text">decisions you can trust.</span></h2>
           <p>I'm open to applied AI, AI solutions and AI program roles in Montreal or remote. The fastest way to reach me is email.</p>
           <div class="actions">
             <a class="btn primary" href="mailto:mateus.schoffen@gmail.com">mateus.schoffen@gmail.com</a>
@@ -524,7 +475,7 @@
     <footer>
       <div class="wrap">
         <span>© <span id="year">2026</span> Mateus Schoffen · Montreal, QC</span>
-        <span><a href="https://github.com/mateusschoffen/mateusschoffen.github.io">Source on GitHub</a></span>
+        <span><a href="https://mateusschoffen.com">mateusschoffen.com</a> · <a href="https://github.com/mateusschoffen/mateusschoffen.github.io">Source</a></span>
       </div>
     </footer>
 

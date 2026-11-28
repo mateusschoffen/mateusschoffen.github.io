@@ -11,3 +11,12 @@ Plain HTML and CSS with no build step, served by GitHub Pages (`.nojekyll`). Lig
 | `resume.html` | Printable résumé |
 | `styles.css`, `main.js` | Styles, theme toggle |
 | `portrait.jpg`, `favicon.svg` | Images |
+
+## Brand
+
+"From signal to decision": a noisy signal passes through a model and comes out as a clean, checked decision. It
+links the MSc research on EEG signals to the guarded LLM agents.
+
+- Colors: teal `#14b8a6` → violet `#8b6cff` gradient; ink `#0a0d12`; paper `#f6f5f1`
+- Type: Space Grotesk (display), Inter (text), JetBrains Mono (labels)
+- Assets: `favicon.svg` (monogram), `og.png` (link preview 1200×630), `brand/linkedin-banner.png` (1584×396), `brand/github-banner.png`
