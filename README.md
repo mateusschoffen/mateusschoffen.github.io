@@ -1,8 +1,13 @@
-# Portfolio
+# mateusschoffen.github.io
 
-Site utilizado como portfólio e currículo, contendo informações pessoais e profissionais. 
+Portfolio of **Mateus Schoffen**, Applied AI Specialist in Montreal: https://mateusschoffen.github.io/
 
-Disponível em: https://mateusschoffen.github.io/
+Plain HTML and CSS with no build step, served by GitHub Pages (`.nojekyll`). Light and dark themes; the résumé page
+(`resume.html`) prints to a clean PDF from the browser.
 
----
-*Template de Umar Ahmed*, alterado e modificado!
+| File | Purpose |
+|---|---|
+| `index.html` | Portfolio |
+| `resume.html` | Printable résumé |
+| `styles.css`, `main.js` | Styles, theme toggle |
+| `portrait.jpg`, `favicon.svg` | Images |
