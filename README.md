@@ -21,6 +21,6 @@ links the MSc research on EEG signals to the guarded LLM agents.
 - Type: Space Grotesk (display), Inter (text), JetBrains Mono (labels)
 - Assets: `favicon.svg` (monogram), `og.png` (link preview 1200×630), `brand/linkedin-banner.png` (1584×396), `brand/github-banner.png`
 
-`brand/banner.html` renders the banners: open it with query parameters (for example `?nophoto=1&left=440px` for
-LinkedIn) at the target size and take a screenshot. "Technology that works for people" pairs a cool tech gradient
-with a warm human accent, a people-and-technology network and the signal waveform.
+`brand/banner.html` renders the banners in the light-blue personal palette. Open it at the target size and take a
+screenshot: as is for GitHub (1280x360), `?maxw=700px&h1=56px` for the link preview (1200x630), and
+`?nopic=1&left=440px&maxw=1180px&h1=58px` for LinkedIn (1584x396).
