@@ -49,17 +49,18 @@
   var tip = document.getElementById("eeg-tip");
   if (!host) return;
 
+  var FR = (document.documentElement.lang || "").slice(0, 2) === "fr";
   var SERIES = [
-    { key: "raw", name: "Raw signal (512)", color: "var(--series-1)", shape: "circle" },
-    { key: "p5", name: "PCA · 5 components", color: "var(--series-2)", shape: "square" },
-    { key: "p30", name: "PCA · 30 components", color: "var(--series-3)", shape: "diamond" },
+    { key: "raw", name: FR ? "Signal brut (512)" : "Raw signal (512)", color: "var(--series-1)", shape: "circle" },
+    { key: "p5", name: FR ? "ACP · 5 composantes" : "PCA · 5 components", color: "var(--series-2)", shape: "square" },
+    { key: "p30", name: FR ? "ACP · 30 composantes" : "PCA · 30 components", color: "var(--series-3)", shape: "diamond" },
   ];
   var DATA = [
     { algo: "Random Forest", raw: 55.79, p5: 59.71, p30: 61.85 },
     { algo: "KNN", raw: 59.18, p5: 53.83, p30: 57.04 },
-    { algo: "J48 decision tree", raw: 54.36, p5: 52.4, p30: 56.5 },
+    { algo: FR ? "Arbre J48" : "J48 decision tree", raw: 54.36, p5: 52.4, p30: 56.5 },
     { algo: "MLP", raw: 55.97, p5: 51.69, p30: 53.29 },
-    { algo: "Logistic Regression", raw: 53.29, p5: 55.25, p30: 52.94 },
+    { algo: FR ? "Rég. logistique" : "Logistic Regression", raw: 53.29, p5: 55.25, p30: 52.94 },
     { algo: "Naive Bayes", raw: 47.23, p5: 54.18, p30: 50.98 },
     { algo: "SVM", raw: 49.19, p5: 49.01, p30: 53.29 },
     { algo: "k-means", raw: 50.1, p5: 50.05, p30: 50.58 },
@@ -67,6 +68,10 @@
   var X_MIN = 45;
   var X_MAX = 65;
   var NS = "http://www.w3.org/2000/svg";
+  function pct(v, digits) {
+    var s = digits == null ? String(v) : v.toFixed(digits);
+    return FR ? s.replace(".", ",") + " %" : s + "%";
+  }
 
   function el(name, attrs, parent) {
     var node = document.createElementNS(NS, name);
@@ -104,7 +109,7 @@
     [45, 50, 55, 60, 65].forEach(function (t) {
       el("line", { x1: x(t), x2: x(t), y1: top, y2: top + DATA.length * rowH, class: t === 50 ? "chance" : "grid" }, svg);
       var label = el("text", { x: x(t), y: height - 8, "text-anchor": "middle", class: "tick" }, svg);
-      label.textContent = t + "%";
+      label.textContent = pct(t);
     });
 
     DATA.forEach(function (row, i) {
@@ -121,7 +126,7 @@
         var cx = x(row[s.key]);
         marker(s.shape, cx, cy, s.color, svg);
         var hit = el("circle", { cx: cx, cy: cy, r: 11, class: "hit", tabindex: "0" }, svg);
-        var text = row.algo + " · " + s.name + ": " + row[s.key].toFixed(2) + "%";
+        var text = row.algo + " · " + s.name + ": " + pct(row[s.key], 2);
         hit.setAttribute("aria-label", text);
         function show() {
           tip.textContent = text;
@@ -144,7 +149,7 @@
     var bx = x(best.p30);
     var by = top + rowH / 2;
     var label = el("text", { x: bx - 9, y: by - 9, "text-anchor": "end", class: "value-label" }, svg);
-    label.textContent = "61.85%";
+    label.textContent = pct(best.p30, 2);
   }
 
   render();
