@@ -20,3 +20,7 @@ links the MSc research on EEG signals to the guarded LLM agents.
 - Colors: teal `#14b8a6` → violet `#8b6cff` gradient; ink `#0a0d12`; paper `#f6f5f1`
 - Type: Space Grotesk (display), Inter (text), JetBrains Mono (labels)
 - Assets: `favicon.svg` (monogram), `og.png` (link preview 1200×630), `brand/linkedin-banner.png` (1584×396), `brand/github-banner.png`
+
+`brand/banner.html` renders the banners: open it with query parameters (for example `?nophoto=1&left=440px` for
+LinkedIn) at the target size and take a screenshot. "Technology that works for people" pairs a cool tech gradient
+with a warm human accent, a people-and-technology network and the signal waveform.
