@@ -6,12 +6,15 @@
     <title>Mateus Schoffen — Résumé</title>
     <meta name="description" content="Résumé of Mateus Schoffen, Applied AI specialist in Montreal, QC." />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
     <style>
       :root {
         --text: #16171a;
         --muted: #4b5058;
         --rule: #d9d9d3;
-        --accent: #0f766e;
+        --accent: #0a7a70;
         --bg: #ffffff;
         --page: #f3f3ef;
         color-scheme: light;
@@ -41,7 +44,7 @@
         margin: 0;
         background: var(--page);
         color: var(--text);
-        font: 15px/1.5 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+        font: 15px/1.5 "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
       }
       .bar {
         max-width: 860px;
@@ -71,7 +74,9 @@
         border-radius: 12px;
       }
       @media (min-width: 720px) { .page { padding: 48px 56px; } }
-      h1 { font-size: 30px; margin: 0; letter-spacing: -0.02em; }
+      h1 { font-family: "Space Grotesk", "Inter", sans-serif; font-size: 32px; margin: 0; letter-spacing: -0.03em; display: flex; align-items: center; gap: 12px; }
+      h1 svg { width: 30px; height: 30px; flex: none; }
+      h2 { font-family: "Space Grotesk", "Inter", sans-serif; }
       .title { color: var(--accent); font-weight: 600; margin: 2px 0 8px; }
       .contact { color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 0; margin: 0; list-style: none; }
       .contact a { color: inherit; }
@@ -120,7 +125,7 @@
 
     <main class="page">
       <header>
-        <h1>Mateus Schoffen</h1>
+        <h1><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#8b6cff"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#rg)"/><path d="M5 18h4l2.2-6 3.3 11 2.8-8.5 1.7 3.5H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Mateus Schoffen</h1>
         <p class="title">Applied AI Specialist · LLM Agents · AI Delivery</p>
         <ul class="contact">
           <li>Montreal, QC, Canada</li>
