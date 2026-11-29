@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found · Mateus Schoffen</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <style>
+      .notfound { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 32px 16px; }
+      .notfound h1 { font-size: clamp(64px, 14vw, 120px); line-height: 1; margin: 0; }
+      .notfound p { color: var(--muted); margin: 14px auto 26px; max-width: 34ch; }
+      .notfound .actions { justify-content: center; }
+    </style>
+  </head>
+  <body>
+    <main class="notfound">
+      <div>
+        <h1 class="grad-text">404</h1>
+        <p>This page doesn't exist, or it moved.<br /><span lang="fr">Cette page n'existe pas ou a été déplacée.</span></p>
+        <div class="actions">
+          <a class="btn primary" href="/">Home</a>
+          <a class="btn" href="/fr/" lang="fr">Accueil</a>
+          <a class="btn" href="/resume.html">Résumé</a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

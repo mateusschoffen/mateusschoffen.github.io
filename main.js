@@ -9,9 +9,17 @@
     return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
   }
   if (button) {
+    // aria-pressed tells screen readers whether dark mode is on
+    var sync = function () {
+      button.setAttribute("aria-pressed", String(currentTheme() === "dark"));
+    };
+    sync();
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    if (mq.addEventListener) mq.addEventListener("change", sync);
     button.addEventListener("click", function () {
       var next = currentTheme() === "dark" ? "light" : "dark";
       root.dataset.theme = next;
+      sync();
       try {
         localStorage.setItem("theme", next);
       } catch (e) {}

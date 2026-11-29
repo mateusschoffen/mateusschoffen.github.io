@@ -17,11 +17,13 @@
     <meta property="og:url" content="https://mateusschoffen.github.io/" />
     <meta property="og:title" content="Mateus Schoffen — Applied AI Specialist" />
     <meta property="og:description" content="From signal to decision. LLM agents with guardrails and evals · MSc in machine learning · Montreal." />
-    <meta property="og:image" content="https://mateusschoffen.github.io/og.png" />
+    <meta property="og:image" content="https://mateusschoffen.github.io/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mateus Schoffen, Applied AI Specialist in Montréal: technology that works for people" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#0a0d12" />
+    <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0d12" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -85,7 +87,7 @@
           <a class="link" href="#contact">Contact</a>
           <a class="lang" href="fr/" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
           <a class="cta" href="resume.html">Résumé</a>
-          <button class="theme-toggle" type="button" aria-label="Toggle dark mode" id="theme-toggle">
+          <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" id="theme-toggle">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg>
           </button>
         </nav>
@@ -115,7 +117,7 @@
 
           <div class="portrait-card">
             <div class="portrait-frame">
-              <img src="portrait.jpg" alt="Portrait of Mateus Schoffen" width="340" height="340" />
+              <img src="portrait.jpg" alt="Portrait of Mateus Schoffen" width="340" height="340" fetchpriority="high" />
             </div>
             <div class="float-chip chip-b">
               <span class="ico" aria-hidden="true">
@@ -303,7 +305,7 @@
                 <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="1.5" y="1.5" width="9" height="9" rx="1.5" fill="var(--series-2)" /></svg>PCA · 5 components</li>
                 <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="var(--series-3)" /></svg>PCA · 30 components</li>
               </ul>
-              <div id="eeg-chart" role="img" aria-label="Dot plot of test accuracy for eight algorithms on raw EEG data and after PCA with 5 and 30 components. All values fall between 47% and 62%. Best: Random Forest with PCA 30 at 61.85%."></div>
+              <div id="eeg-chart" role="group" aria-label="Dot plot of test accuracy for eight algorithms on raw EEG data and after PCA with 5 and 30 components. All values fall between 47% and 62%. Best: Random Forest with PCA 30 at 61.85%."></div>
               <div class="tooltip" id="eeg-tip" role="status"></div>
               <details class="table-view">
                 <summary>Show the data table</summary>
