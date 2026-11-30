@@ -30,9 +30,9 @@ Place: Montréal, QC. Languages: English first, French versions for Québec. Sit
 - Concrete, true claims only. Use real numbers, and never inflate them.
 - No hype words ("revolutionary", "guru", "ninja"). Lowercase is fine for the motto: `keep it simple.`
 
-## Two palettes
+## Palette: light blue
 
-**Images (banners, previews, post cards) use the light-blue palette.** This is the personal brand color.
+Light blue is the personal brand color, used for images and for the website alike.
 
 | Role | Hex | Where |
 | --- | --- | --- |
@@ -47,9 +47,12 @@ Place: Montréal, QC. Languages: English first, French versions for Québec. Sit
 | Separators | `#8fb0d4` | the `·` between roles |
 | Dot grid | `rgb(37 99 235 / .10)`, 1.3px dots every 24px | fades out from the left |
 
-**The website UI uses teal → violet** (`#0d9488` → `#6d4aff`; dark theme `#2dd4bf` → `#9b87ff`), defined in
-`styles.css`. Don't mix the two palettes in one image. The favicon uses teal → violet, and the mark in images uses
-cyan → royal blue.
+**On the website** the same blues are tokens in `styles.css`. In the light theme, links and labels use
+`#1d64c8`, gradient text runs `#1d6fd6` → `#1a8be0`, and the main button runs `#1d6fd6` → `#2563eb`. The dark theme
+(navy `#0a1020`) uses `#38bdf8` / `#7cc4fb` / `#60a5fa`. Each text color passes WCAG AA (4.5:1) on its background,
+and gradient text passes 3:1 for large type. Pure sky `#2a9df4` is too light for text on white, so it goes only in
+images, large headlines and decoration. The chart's data colors (`--series-*`) are a separate, colorblind-checked set:
+leave them as they are.
 
 ## Type
 
@@ -68,7 +71,7 @@ Break it into two lines when space allows: "Technology that works / for people."
 
 - **The pulse mark:** a rounded square (`rx 9` on a 32 grid) with a white heartbeat line. Path:
   `M5 18h4l2.2-6 3.3 11 2.8-8.5 1.7 3.5H27`, stroke 2.2, round caps.
-  It uses the cyan → royal gradient in images and teal → violet in the favicon.
+  It always uses the cyan `#38bdf8` → royal `#2563eb` gradient, in the favicon too.
 - **The converging signal:** 5 to 6 thin lines (2px at 1x) that start noisy and transparent and get calmer and
   bluer. They merge into one line that ends in a royal-blue dot with a soft halo. `keep it simple.` sits next to
   that dot. It is generated in `linkedin.html`. Reuse that code; don't redraw it by hand.
@@ -128,7 +131,7 @@ Paste this when asking an AI tool for a new image:
 
 ## Checklist before publishing
 
-- [ ] Right palette for the job (light blue for images)
+- [ ] Light-blue palette, no other brand colors
 - [ ] At most 3 text elements, and the motif is there
 - [ ] Readable at the size people see it (shrunk preview checked)
 - [ ] Safe zones clear (profile photo, edit buttons)
