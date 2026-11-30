@@ -1,0 +1,10 @@
+# Keeps the GitHub Actions used by the site check up to date (weekly, one grouped PR).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
