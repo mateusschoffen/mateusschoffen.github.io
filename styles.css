@@ -328,6 +328,10 @@ h1 {
   margin: 0 0 18px;
 }
 
+.tagline .accent {
+  color: var(--accent-text);
+}
+
 .lead {
   font-size: clamp(17px, 2vw, 19px);
   color: var(--muted);
