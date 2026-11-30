@@ -3,64 +3,65 @@
 <head>
 <meta charset="utf-8">
 <title>LinkedIn banner</title>
-<!-- Render at 1584x396 with Edge --force-device-scale-factor=2 (see README). -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<!-- Render at 1584x396 with Edge --force-device-scale-factor=2 (see README).
+     LinkedIn shows it at about 75% on desktop, so nothing here is smaller than 20px,
+     and the name is left out: the profile shows it right below the banner. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="common.css">
 <style>
-body{background:linear-gradient(115deg,#f7fbff 0%,#eef6fe 55%,#e3f1ff 100%);color:#0f1b2d}
-body::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgb(37 99 235/.10) 1.2px,transparent 1.2px);background-size:22px 22px;mask-image:linear-gradient(90deg,#000 0%,transparent 40%)}
-/* The left 430px stay empty: LinkedIn's profile photo sits there. */
-.wrap{position:absolute;left:430px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center}
-.brand{display:flex;align-items:center;gap:10px;margin-bottom:14px;color:#4a6a8c;font-size:14px}
-h1{font-size:56px}
-.tag{font-family:"Space Grotesk";font-weight:600;font-size:29px;letter-spacing:-.02em;margin:.25em 0 .4em}
-.tag b{color:#1d6fd6;font-weight:600}.tag em{font-style:normal;color:#2a9df4}
-.lead{font-size:15.5px;color:#3d5470;line-height:1.5;margin:0;white-space:nowrap}
-.lead span{color:#9bb3cc;padding:0 .45em}
+body{background:linear-gradient(115deg,#f7fbff 0%,#eef6fe 55%,#e1efff 100%);color:#0f1b2d}
+body::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgb(37 99 235/.10) 1.3px,transparent 1.3px);background-size:24px 24px;mask-image:linear-gradient(90deg,#000 0%,transparent 30%)}
+/* LinkedIn's profile photo covers about x 45-365 in the lower half: text starts at 410. */
+.wrap{position:absolute;left:410px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;padding-bottom:6px}
+.tag{font-family:"Space Grotesk";font-weight:700;font-size:60px;line-height:1.02;letter-spacing:-.035em;margin:0}
+.tag b{color:#1d6fd6;font-weight:700}.tag em{font-style:normal;color:#2a9df4}
+.roles{font-size:23px;font-weight:600;color:#2b4766;margin:20px 0 0;white-space:nowrap}
+.roles span{color:#8fb0d4;padding:0 .4em;font-weight:500}
+.site{display:flex;align-items:center;gap:11px;margin-top:16px;font-size:20px;color:#3f6189;white-space:nowrap}
+.site .mark{width:30px;height:30px}
 svg.signal{position:absolute;left:0;top:0}
-.motto{position:absolute;font-size:13px;color:#5b7898;letter-spacing:.01em;transform:translateX(-50%);white-space:nowrap}
+.motto{position:absolute;font-size:21px;color:#2f5680;white-space:nowrap;transform:translateX(-100%)}
 </style>
 </head>
 <body>
 <svg class="signal" width="1584" height="396" viewBox="0 0 1584 396" aria-hidden="true">
   <defs>
-    <linearGradient id="fade" x1="1090" x2="1490" gradientUnits="userSpaceOnUse">
+    <linearGradient id="fade" x1="1060" x2="1450" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#7cc4fb" stop-opacity="0"/>
-      <stop offset=".25" stop-color="#7cc4fb" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#2563eb" stop-opacity=".9"/>
+      <stop offset=".3" stop-color="#5fb3f8" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="1"/>
     </linearGradient>
   </defs>
-  <g id="traces" fill="none" stroke="url(#fade)" stroke-width="1.4" stroke-linecap="round"></g>
-  <circle id="end" r="4.5" fill="#2563eb"/>
-  <circle id="halo" r="11" fill="none" stroke="#2563eb" stroke-opacity=".25" stroke-width="1.4"/>
+  <g id="traces" fill="none" stroke="url(#fade)" stroke-width="2" stroke-linecap="round"></g>
+  <circle id="halo" r="15" fill="#2563eb" fill-opacity=".10" stroke="#2563eb" stroke-opacity=".35" stroke-width="2"/>
+  <circle id="end" r="6.5" fill="#2563eb"/>
 </svg>
 <div class="wrap">
-  <div class="brand"><svg class="mark" viewBox="0 0 32 32"><defs><linearGradient id="gm" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#gm)"/><path d="M5 18h4l2.2-6 3.3 11 2.8-8.5 1.7 3.5H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="mono">mateusschoffen.github.io · Montréal, QC</span></div>
-  <h1>Mateus Schoffen</h1>
-  <p class="tag"><b>Technology</b> that works <em>for people.</em></p>
-  <p class="lead">IT project delivery<span>/</span>Applied AI &amp; LLM agents<span>/</span>University professor<span>/</span>Hackathon mentor</p>
+  <p class="tag"><b>Technology</b> that works<br><em>for people.</em></p>
+  <p class="roles">IT project delivery<span>·</span>Applied AI<span>·</span>Teaching<span>·</span>Hackathons</p>
+  <div class="site"><svg class="mark" viewBox="0 0 32 32"><defs><linearGradient id="gm" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#gm)"/><path d="M5 18h4l2.2-6 3.3 11 2.8-8.5 1.7 3.5H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="mono">mateusschoffen.github.io</span></div>
 </div>
 <span class="motto mono" id="motto">keep it simple.</span>
 <script>
 // Several noisy channels (like EEG) calm down and merge into one clean line: the complex made simple.
-const X0 = 1090, X1 = 1420, END = 1490, CY = 198, CHANNELS = 6;
+const X0 = 1060, X1 = 1390, END = 1460, CY = 190, CHANNELS = 5;
 let seed = 7;
 const rand = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
 const g = document.getElementById("traces");
 for (let c = 0; c < CHANNELS; c++) {
-  const base = CY + (c - (CHANNELS - 1) / 2) * 26;
-  const waves = [0, 1, 2].map(() => ({ f: 0.03 + rand() * 0.09, p: rand() * 6.28, a: 0.4 + rand() * 0.6 }));
+  const base = CY + (c - (CHANNELS - 1) / 2) * 30;
+  const waves = [0, 1, 2].map(() => ({ f: 0.03 + rand() * 0.08, p: rand() * 6.28, a: 0.4 + rand() * 0.6 }));
   let d = "";
   for (let x = X0; x <= END; x += 2) {
     const t = Math.min(1, (x - X0) / (X1 - X0));
     const ease = t * t * (3 - 2 * t);
     const noise = waves.reduce((s, w) => s + w.a * Math.sin(x * w.f + w.p), 0);
-    const y = base + (CY - base) * ease + noise * 9 * (1 - ease);
+    const y = base + (CY - base) * ease + noise * 10 * (1 - ease);
     d += (d ? "L" : "M") + x + " " + y.toFixed(1);
   }
   const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
   path.setAttribute("d", d);
-  path.setAttribute("stroke-opacity", (0.45 + 0.55 * (1 - Math.abs(c - 2.5) / 2.5)).toFixed(2));
+  path.setAttribute("stroke-opacity", (0.55 + 0.45 * (1 - Math.abs(c - 2) / 2)).toFixed(2));
   g.appendChild(path);
 }
 for (const id of ["end", "halo"]) {
@@ -69,8 +70,8 @@ for (const id of ["end", "halo"]) {
   el.setAttribute("cy", CY);
 }
 const motto = document.getElementById("motto");
-motto.style.left = END + "px";
-motto.style.top = CY + 22 + "px";
+motto.style.left = END + 16 + "px";
+motto.style.top = CY + 30 + "px";
 </script>
 </body>
 </html>

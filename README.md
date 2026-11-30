@@ -39,6 +39,7 @@ links the MSc research on EEG signals to the guarded LLM agents.
 
 `brand/banner.html` renders the banners in the light-blue personal palette. Open it at the target size and take a
 screenshot: as is for GitHub (1280x360) and `?maxw=700px&h1=56px` for the link preview (1200x630).
-`brand/linkedin.html` is the LinkedIn banner (1584x396): no photo, the left 430px left free for the profile photo, and
-EEG-like channels that merge into one line, "keep it simple.".
+`brand/linkedin.html` is the LinkedIn banner (1584x396). LinkedIn shows it at ~75%, so no text is under 20px and the
+name is left out (the profile shows it below); the left 410px stay clear of the profile photo; EEG-like channels merge
+into one line, "keep it simple.".
 Render with Edge `--force-device-scale-factor=2` so the PNGs are 2x (retina) resolution.
