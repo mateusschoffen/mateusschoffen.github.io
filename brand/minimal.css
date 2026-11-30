@@ -1,0 +1,12 @@
+/* The minimal banner style (LinkedIn cover, GitHub profile). Each page sets the sizes on :root. See README.md. */
+body{background:linear-gradient(115deg,#f7fbff 0%,#eef6fe 55%,#e1efff 100%);color:#0f1b2d}
+body::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgb(37 99 235/.10) 1.3px,transparent 1.3px);background-size:24px 24px;mask-image:linear-gradient(90deg,#000 0%,transparent 30%)}
+.wrap{position:absolute;left:var(--left);top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;padding-bottom:6px}
+.tag{font-family:"Space Grotesk";font-weight:700;font-size:var(--tag);line-height:1.02;letter-spacing:-.035em;margin:0}
+.tag b{color:#1d6fd6;font-weight:700}.tag em{font-style:normal;color:#2a9df4}
+.roles{font-size:var(--roles);font-weight:600;color:#2b4766;margin:.87em 0 0;white-space:nowrap}
+.roles span{color:#8fb0d4;padding:0 .4em;font-weight:500}
+.site{display:flex;align-items:center;gap:.55em;margin-top:.8em;font-size:var(--site);color:#3f6189;white-space:nowrap}
+.site .mark{width:1.5em;height:1.5em}
+svg.signal{position:absolute;left:0;top:0}
+.motto{position:absolute;font-size:var(--motto);color:#2f5680;white-space:nowrap;transform:translateX(-100%)}

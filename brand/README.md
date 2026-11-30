@@ -74,10 +74,10 @@ Break it into two lines when space allows: "Technology that works / for people."
   It always uses the cyan `#38bdf8` → royal `#2563eb` gradient, in the favicon too.
 - **The converging signal:** 5 to 6 thin lines (2px at 1x) that start noisy and transparent and get calmer and
   bluer. They merge into one line that ends in a royal-blue dot with a soft halo. `keep it simple.` sits next to
-  that dot. It is generated in `linkedin.html`. Reuse that code; don't redraw it by hand.
+  that dot. It is drawn by `signal.js` (`drawSignal({...})`). Reuse it; don't redraw it by hand.
 - **The dot grid:** subtle texture that fades out across the first ~30–40% of the width.
-- **Pills:** white, 1px `#c9e2fa` border, fully rounded. Use them only where there is room (the GitHub banner, post
-  cards). The LinkedIn banner is too small for them.
+- **Pills:** white, 1px `#c9e2fa` border, fully rounded. Use them only where there is room (post cards). The
+  banners are too small for them.
 
 ## Rules that keep it readable and minimal
 
@@ -100,9 +100,9 @@ Break it into two lines when space allows: "Technology that works / for people."
 | Asset | Source | Size (1x) | Shipped file |
 | --- | --- | --- | --- |
 | LinkedIn cover | `linkedin.html` | 1584×396 | `linkedin-banner.png` (rendered at 2x) |
-| GitHub / generic banner | `banner.html` | 1280×360 | `github-banner.png` (2x) |
+| GitHub profile README banner | `github.html` | 1280×360 | `github-banner.png` (2x), copied to `assets/banner.png` in the `mateusschoffen/mateusschoffen` repo |
 | Link preview (og:image) | `banner.html?maxw=700px&h1=56px&lead=17px` | 1200×630 | `../og.png` (2x source), `../og.jpg` (1x, at most 300 KB for WhatsApp) |
-| LinkedIn post card | a page like `banner.html` | 1200×1200 | PNG at 2x |
+| LinkedIn post card | a page like `github.html` | 1200×1200 | PNG at 2x |
 
 ## Making the images
 
@@ -114,8 +114,8 @@ It uses Edge or Chrome in headless mode. Set `BROWSER=/path/to/chrome` if neithe
 from `og.png` (1200×630, JPEG quality ~85, at most 300 KB). `python scripts/check_site.py` fails if the size or
 weight is wrong.
 
-**For a new format:** copy `linkedin.html`, set `html, body` to the new size (through `common.css`), keep the
-palette, fonts and motif, and add a line to `render.sh`.
+**For a new format:** copy `github.html`, set its sizes on `:root` (`--left`, `--tag`, `--roles`, `--site`, `--motto`) and
+the motif position in `drawSignal`, size the type for how wide the image is shown, and add a line to `render.sh`.
 
 ## Brief for an AI tool
 

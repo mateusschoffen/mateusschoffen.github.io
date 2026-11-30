@@ -25,6 +25,6 @@ shoot() { # page+query, width, height, output
 }
 
 shoot "linkedin.html"                    1584 396 "$ROOT/brand/linkedin-banner.png"
-shoot "banner.html"                      1280 360 "$ROOT/brand/github-banner.png"
+shoot "github.html"                      1280 360 "$ROOT/brand/github-banner.png"
 shoot "banner.html?maxw=700px&h1=56px&lead=17px" 1200 630 "$ROOT/og.png"
 echo "Now rebuild og.jpg from og.png (1200x630, at most 300 KB) and run: python scripts/check_site.py"
