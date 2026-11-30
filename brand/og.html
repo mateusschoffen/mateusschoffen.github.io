@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Link preview</title>
+<!-- 1200x630, the og:image. Feeds show it about 500px wide (~42%), so the type is big.
+     ?lang=fr renders the French version for /fr/. The name is left out: og:title carries it. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="minimal.css">
+<style>
+:root{--left:80px;--tag:88px;--roles:32px;--site:28px;--motto:27px}
+.wrap{top:62px;bottom:auto;justify-content:flex-start;padding:0}
+.site{order:-1;margin:0 0 34px}
+.roles{margin-top:28px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="tag" id="tag"><b>Technology</b> that works<br><em>for people.</em></p>
+  <p class="roles" id="roles">IT project delivery<span>·</span>Applied AI<span>·</span>Teaching<span>·</span>Hackathons</p>
+  <div class="site"><svg class="mark" viewBox="0 0 32 32"><defs><linearGradient id="gm" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#gm)"/><path d="M5 18h4l2.2-6 3.3 11 2.8-8.5 1.7 3.5H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="mono">mateusschoffen.github.io</span></div>
+</div>
+<span class="motto mono" id="motto">keep it simple.</span>
+<script src="signal.js"></script>
+<script>
+if (new URLSearchParams(location.search).get("lang") === "fr") {
+  document.documentElement.lang = "fr";
+  document.getElementById("tag").innerHTML = "La <b>technologie</b><br><em>au service des gens.</em>";
+  document.getElementById("roles").innerHTML =
+    "Gestion de projets TI<span>·</span>IA appliquée<span>·</span>Enseignement<span>·</span>Hackathons";
+}
+drawSignal({ x0: 520, x1: 1010, end: 1090, cy: 512, spread: 34, amp: 12 });
+</script>
+</body>
+</html>
