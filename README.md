@@ -31,7 +31,7 @@ When you change one language, make the same change in the other: the check catch
 ## Brand
 
 "Technology that works for people", with the motto "keep it simple.". The signature motif runs from signal to decision:
-noisy EEG-like channels merge into one clean line. Images use the light-blue palette. The site UI uses teal → violet.
+noisy EEG-like channels merge into one clean line. Images and the site share one light-blue palette.
 
 **Everything about making images is in [brand/README.md](brand/README.md):** palette, type, the pulse mark, the
 converging-signal motif, safe zones, formats, a brief to paste into AI tools and a checklist. `sh brand/render.sh`

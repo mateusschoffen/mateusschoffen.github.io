@@ -1,19 +1,20 @@
 /* Mateus Schoffen — portfolio. Brand: "From signal to decision". Plain CSS, no build step. */
 
 :root {
-  --bg: #f6f5f1;
+  --bg: #f6faff;
   --surface: #ffffff;
-  --surface-2: #efeee9;
-  --text: #0e1116;
-  --muted: #59606b;
-  --border: #e2e0d8;
-  --accent: #0d9488;
-  --accent-text: #0a7a70;
-  --accent-2: #6d4aff;
-  --accent-soft: #d5f5f0;
-  --grad: linear-gradient(100deg, #0d9488 0%, #6d4aff 100%);
-  --glow-1: rgb(13 148 136 / 0.16);
-  --glow-2: rgb(109 74 255 / 0.12);
+  --surface-2: #eaf3fd;
+  --text: #0f1b2d;
+  --muted: #4a6079;
+  --border: #d6e6f7;
+  --accent: #2563eb;
+  --accent-text: #1d64c8;
+  --accent-2: #2563eb;
+  --accent-soft: #e3effd;
+  --grad: linear-gradient(100deg, #1d6fd6 0%, #1a8be0 100%);
+  --btn: linear-gradient(100deg, #1d6fd6 0%, #2563eb 100%);
+  --glow-1: rgb(42 157 244 / 0.16);
+  --glow-2: rgb(37 99 235 / 0.10);
   --shadow: 0 1px 2px rgb(15 20 30 / 0.04), 0 12px 32px rgb(15 20 30 / 0.06);
   --radius: 18px;
   --max: 1160px;
@@ -25,38 +26,40 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0a0d12;
-    --surface: #11151c;
-    --surface-2: #171c25;
-    --text: #eef1f6;
-    --muted: #98a1b0;
-    --border: #232a36;
-    --accent: #2dd4bf;
-    --accent-text: #5eead4;
-    --accent-2: #9b87ff;
-    --accent-soft: #0f302d;
-    --grad: linear-gradient(100deg, #2dd4bf 0%, #9b87ff 100%);
-    --glow-1: rgb(45 212 191 / 0.14);
-    --glow-2: rgb(155 135 255 / 0.14);
+    --bg: #0a1020;
+    --surface: #101a2c;
+    --surface-2: #16223a;
+    --text: #eaf2fc;
+    --muted: #9fb2c8;
+    --border: #22324a;
+    --accent: #38bdf8;
+    --accent-text: #7cc4fb;
+    --accent-2: #60a5fa;
+    --accent-soft: #0e2a44;
+    --grad: linear-gradient(100deg, #38bdf8 0%, #60a5fa 100%);
+    --btn: linear-gradient(100deg, #2563eb 0%, #1d4ed8 100%);
+    --glow-1: rgb(56 189 248 / 0.12);
+    --glow-2: rgb(37 99 235 / 0.20);
     --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 16px 40px rgb(0 0 0 / 0.35);
     color-scheme: dark;
   }
 }
 
 :root[data-theme="dark"] {
-  --bg: #0a0d12;
-  --surface: #11151c;
-  --surface-2: #171c25;
-  --text: #eef1f6;
-  --muted: #98a1b0;
-  --border: #232a36;
-  --accent: #2dd4bf;
-  --accent-text: #5eead4;
-  --accent-2: #9b87ff;
-  --accent-soft: #0f302d;
-  --grad: linear-gradient(100deg, #2dd4bf 0%, #9b87ff 100%);
-  --glow-1: rgb(45 212 191 / 0.14);
-  --glow-2: rgb(155 135 255 / 0.14);
+  --bg: #0a1020;
+  --surface: #101a2c;
+  --surface-2: #16223a;
+  --text: #eaf2fc;
+  --muted: #9fb2c8;
+  --border: #22324a;
+  --accent: #38bdf8;
+  --accent-text: #7cc4fb;
+  --accent-2: #60a5fa;
+  --accent-soft: #0e2a44;
+  --grad: linear-gradient(100deg, #38bdf8 0%, #60a5fa 100%);
+  --btn: linear-gradient(100deg, #2563eb 0%, #1d4ed8 100%);
+  --glow-1: rgb(56 189 248 / 0.12);
+  --glow-2: rgb(37 99 235 / 0.20);
   --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 16px 40px rgb(0 0 0 / 0.35);
   color-scheme: dark;
 }
@@ -363,7 +366,7 @@ h1 {
 
 .btn.primary {
   border: 0;
-  background: var(--grad);
+  background: var(--btn);
   color: #fff;
   box-shadow: 0 8px 24px color-mix(in srgb, var(--accent-2) 30%, transparent);
 }
