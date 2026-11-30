@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GitHub profile banner</title>
+<!-- 1280x360, the banner at the top of the GitHub profile README. GitHub shows it about 830px wide (~65%),
+     so the type is larger than on LinkedIn. Nothing covers it, so the text starts near the left edge,
+     and the name is left out: the profile sidebar shows it. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="minimal.css">
+<style>:root{--left:76px;--tag:64px;--roles:25px;--site:22px;--motto:23px}</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="tag"><b>Technology</b> that works<br><em>for people.</em></p>
+  <p class="roles">IT project delivery<span>·</span>Applied AI<span>·</span>Teaching<span>·</span>Hackathons</p>
+  <div class="site"><svg class="mark" viewBox="0 0 32 32"><defs><linearGradient id="gm" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#gm)"/><path d="M5 18h4l2.2-6 3.3 11 2.8-8.5 1.7 3.5H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="mono">mateusschoffen.github.io</span></div>
+</div>
+<span class="motto mono" id="motto">keep it simple.</span>
+<script src="signal.js"></script>
+<script>drawSignal({ x0: 800, x1: 1100, end: 1170, cy: 172 });</script>
+</body>
+</html>
