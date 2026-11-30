@@ -38,7 +38,7 @@ links the MSc research on EEG signals to the guarded LLM agents.
 - Assets: `favicon.svg` (monogram), `og.jpg` (link preview 1200×630, ~90 KB), `og.png` (its 2x source), `brand/linkedin-banner.png` (1584×396), `brand/github-banner.png`
 
 `brand/banner.html` renders the banners in the light-blue personal palette. Open it at the target size and take a
-screenshot: as is for GitHub (1280x360), `?maxw=700px&h1=56px` for the link preview (1200x630), and
-`?left=430px&maxw=1170px&h1=56px&tag=29px&lead=15.5px&chip=12.5px&motto=19px&motto_text=Keep%20it%20simple!`
-for LinkedIn (1584x396). `motto_text` adds a tilted sticker next to the name (`motto_at=below` puts it under the chips).
+screenshot: as is for GitHub (1280x360) and `?maxw=700px&h1=56px` for the link preview (1200x630).
+`brand/linkedin.html` is the LinkedIn banner (1584x396): no photo, the left 430px left free for the profile photo, and
+EEG-like channels that merge into one line, "keep it simple.".
 Render with Edge `--force-device-scale-factor=2` so the PNGs are 2x (retina) resolution.
