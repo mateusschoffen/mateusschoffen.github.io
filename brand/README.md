@@ -1,0 +1,136 @@
+# Brand guide
+
+How the images for Mateus Schoffen's personal brand are made: banners, link previews, post cards. Read this before
+creating a new image, by hand or with an AI tool, so everything keeps looking like one person.
+
+## The idea
+
+**Technology that works for people.** Fourteen years of IT project delivery, applied AI and teaching, all aimed at
+people getting more out of technology.
+
+**keep it simple.** The working motto. It is shown quietly, never shouted.
+
+The visual story is **from signal to decision**: several noisy signals, like the EEG channels from the MSc research,
+calm down and merge into one clean line. Complex in, simple out. This is the signature motif. It also links the
+research (PCA on EEG, reducing many channels to what matters) to the guarded LLM agents (messy requests in, checked
+decisions out).
+
+| Pillar | Use these words |
+| --- | --- |
+| IT project delivery | "IT project delivery" |
+| Applied AI | "Applied AI", "LLM agents" |
+| Teaching | "Teaching", "University professor" |
+| Hackathons | "Hackathons", "Hackathon mentor" |
+
+Place: Montréal, QC. Languages: English first, French versions for Québec. Site: `mateusschoffen.github.io`.
+
+## Voice
+
+- Short and plain. One idea per image.
+- Concrete, true claims only. Use real numbers, and never inflate them.
+- No hype words ("revolutionary", "guru", "ninja"). Lowercase is fine for the motto: `keep it simple.`
+
+## Two palettes
+
+**Images (banners, previews, post cards) use the light-blue palette.** This is the personal brand color.
+
+| Role | Hex | Where |
+| --- | --- | --- |
+| Background | `#f7fbff` → `#eef6fe` → `#e1efff` | 115° linear gradient |
+| Ink (headlines) | `#0f1b2d` | main text |
+| Deep blue | `#1d6fd6` | the word "Technology" |
+| Sky blue | `#2a9df4` | "for people." |
+| Royal blue | `#2563eb` | the end of the signal, the end dot, gradient ends |
+| Cyan | `#38bdf8` | gradient starts, small accents |
+| Body text | `#2b4766` | role lines, sub-text |
+| Quiet text | `#2f5680` / `#3f6189` | motto, URL |
+| Separators | `#8fb0d4` | the `·` between roles |
+| Dot grid | `rgb(37 99 235 / .10)`, 1.3px dots every 24px | fades out from the left |
+
+**The website UI uses teal → violet** (`#0d9488` → `#6d4aff`; dark theme `#2dd4bf` → `#9b87ff`), defined in
+`styles.css`. Don't mix the two palettes in one image. The favicon uses teal → violet, and the mark in images uses
+cyan → royal blue.
+
+## Type
+
+| Font | Weight | Use |
+| --- | --- | --- |
+| Space Grotesk | 700, letter-spacing `-0.035em`, line-height ~1.02 | headlines and taglines |
+| Inter | 500 / 600 | roles, sentences |
+| JetBrains Mono | 500 | URL, motto, small labels |
+
+All three come from Google Fonts.
+
+**The tagline treatment:** "**Technology**" in deep blue, "that works" in ink, "**for people.**" in sky blue.
+Break it into two lines when space allows: "Technology that works / for people."
+
+## Elements
+
+- **The pulse mark:** a rounded square (`rx 9` on a 32 grid) with a white heartbeat line. Path:
+  `M5 18h4l2.2-6 3.3 11 2.8-8.5 1.7 3.5H27`, stroke 2.2, round caps.
+  It uses the cyan → royal gradient in images and teal → violet in the favicon.
+- **The converging signal:** 5 to 6 thin lines (2px at 1x) that start noisy and transparent and get calmer and
+  bluer. They merge into one line that ends in a royal-blue dot with a soft halo. `keep it simple.` sits next to
+  that dot. It is generated in `linkedin.html`. Reuse that code; don't redraw it by hand.
+- **The dot grid:** subtle texture that fades out across the first ~30–40% of the width.
+- **Pills:** white, 1px `#c9e2fa` border, fully rounded. Use them only where there is room (the GitHub banner, post
+  cards). The LinkedIn banner is too small for them.
+
+## Rules that keep it readable and minimal
+
+1. **Design for the size people see.** LinkedIn shows the cover at about 75%. At the size it is shown, no text
+   should be under ~15px, so on the LinkedIn banner nothing is under 20px.
+2. **Three text elements at most** next to the motif. On the LinkedIn banner these are the tagline, the roles and
+   the URL. The motto is part of the motif.
+3. **Don't repeat what the platform already shows.** LinkedIn prints the name and photo right below the cover, so
+   neither goes on the cover.
+4. **Keep the safe zones clear.**
+   - LinkedIn cover: the profile photo covers about x 45–365 in the lower half, and the edit pencil sits in the
+     top-right corner (about x 1470–1560, y 40–110). Start text at x 410 or later.
+5. **Plenty of empty space.** If it feels busy, remove something rather than shrinking it.
+6. **Light theme only** for images. They are read on white feeds.
+7. **Check it at real size before publishing.** Shrink the PNG to its display width (LinkedIn cover: 1180px) and
+   look at it.
+
+## Formats
+
+| Asset | Source | Size (1x) | Shipped file |
+| --- | --- | --- | --- |
+| LinkedIn cover | `linkedin.html` | 1584×396 | `linkedin-banner.png` (rendered at 2x) |
+| GitHub / generic banner | `banner.html` | 1280×360 | `github-banner.png` (2x) |
+| Link preview (og:image) | `banner.html?maxw=700px&h1=56px&lead=17px` | 1200×630 | `../og.png` (2x source), `../og.jpg` (1x, at most 300 KB for WhatsApp) |
+| LinkedIn post card | a page like `banner.html` | 1200×1200 | PNG at 2x |
+
+## Making the images
+
+```sh
+sh brand/render.sh          # renders linkedin-banner.png, github-banner.png and og.png at 2x
+```
+
+It uses Edge or Chrome in headless mode. Set `BROWSER=/path/to/chrome` if neither is found. Then rebuild `og.jpg`
+from `og.png` (1200×630, JPEG quality ~85, at most 300 KB). `python scripts/check_site.py` fails if the size or
+weight is wrong.
+
+**For a new format:** copy `linkedin.html`, set `html, body` to the new size (through `common.css`), keep the
+palette, fonts and motif, and add a line to `render.sh`.
+
+## Brief for an AI tool
+
+Paste this when asking an AI tool for a new image:
+
+> Personal brand of Mateus Schoffen (Montréal; IT project delivery, applied AI, teaching, hackathons). Tagline
+> "Technology that works for people." Motto "keep it simple." shown small, in JetBrains Mono. Light-blue palette:
+> background #f7fbff→#e1efff, ink #0f1b2d, deep blue #1d6fd6, sky #2a9df4, royal #2563eb. Fonts: Space Grotesk
+> 700 for headlines, Inter 500/600 for text, JetBrains Mono for small labels. Signature motif: several thin noisy
+> lines (like EEG channels) that calm down and merge into one clean line ending in a blue dot. Minimal: at most 3
+> text elements, lots of empty space, no stock photos, no text that is too small at the size people see it.
+> Follow brand/README.md in github.com/mateusschoffen/mateusschoffen.github.io.
+
+## Checklist before publishing
+
+- [ ] Right palette for the job (light blue for images)
+- [ ] At most 3 text elements, and the motif is there
+- [ ] Readable at the size people see it (shrunk preview checked)
+- [ ] Safe zones clear (profile photo, edit buttons)
+- [ ] Rendered at 2x; og image at most 300 KB
+- [ ] Claims are true and match the site

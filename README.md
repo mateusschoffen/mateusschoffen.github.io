@@ -30,16 +30,9 @@ When you change one language, make the same change in the other: the check catch
 
 ## Brand
 
-"From signal to decision": a noisy signal passes through a model and comes out as a clean, checked decision. It
-links the MSc research on EEG signals to the guarded LLM agents.
+"Technology that works for people", with the motto "keep it simple.". The signature motif runs from signal to decision:
+noisy EEG-like channels merge into one clean line. Images use the light-blue palette. The site UI uses teal → violet.
 
-- Colors: teal `#14b8a6` → violet `#8b6cff` gradient; ink `#0a0d12`; paper `#f6f5f1`
-- Type: Space Grotesk (display), Inter (text), JetBrains Mono (labels)
-- Assets: `favicon.svg` (monogram), `og.jpg` (link preview 1200×630, ~90 KB), `og.png` (its 2x source), `brand/linkedin-banner.png` (1584×396), `brand/github-banner.png`
-
-`brand/banner.html` renders the banners in the light-blue personal palette. Open it at the target size and take a
-screenshot: as is for GitHub (1280x360) and `?maxw=700px&h1=56px` for the link preview (1200x630).
-`brand/linkedin.html` is the LinkedIn banner (1584x396). LinkedIn shows it at ~75%, so no text is under 20px and the
-name is left out (the profile shows it below); the left 410px stay clear of the profile photo; EEG-like channels merge
-into one line, "keep it simple.".
-Render with Edge `--force-device-scale-factor=2` so the PNGs are 2x (retina) resolution.
+**Everything about making images is in [brand/README.md](brand/README.md):** palette, type, the pulse mark, the
+converging-signal motif, safe zones, formats, a brief to paste into AI tools and a checklist. `sh brand/render.sh`
+re-renders the LinkedIn cover, the GitHub banner and `og.png` at 2x.
