@@ -101,18 +101,18 @@ Break it into two lines when space allows: "Technology that works / for people."
 | --- | --- | --- | --- |
 | LinkedIn cover | `linkedin.html` | 1584×396 | `linkedin-banner.png` (rendered at 2x) |
 | GitHub profile README banner | `github.html` | 1280×360 | `github-banner.png` (2x), copied to `assets/banner.png` in the `mateusschoffen/mateusschoffen` repo |
-| Link preview (og:image) | `banner.html?maxw=700px&h1=56px&lead=17px` | 1200×630 | `../og.png` (2x source), `../og.jpg` (1x, at most 300 KB for WhatsApp) |
+| Link preview (og:image) | `og.html` (English), `og.html?lang=fr` (French, for `/fr/`) | 1200×630, shown ~500px wide | `../og.png` / `../og-fr.png` (2x sources), `../og.jpg` / `../og-fr.jpg` (1x, at most 300 KB for WhatsApp) |
 | LinkedIn post card | a page like `github.html` | 1200×1200 | PNG at 2x |
 
 ## Making the images
 
 ```sh
-sh brand/render.sh          # renders linkedin-banner.png, github-banner.png and og.png at 2x
+sh brand/render.sh          # renders both banners and both link previews at 2x, then the og JPEGs
 ```
 
-It uses Edge or Chrome in headless mode. Set `BROWSER=/path/to/chrome` if neither is found. Then rebuild `og.jpg`
-from `og.png` (1200×630, JPEG quality ~85, at most 300 KB). `python scripts/check_site.py` fails if the size or
-weight is wrong.
+It uses Edge or Chrome in headless mode (set `BROWSER=/path/to/chrome` if neither is found) and Python with Pillow for
+the JPEGs (set `PYTHON=` to pick an interpreter). `python scripts/check_site.py` fails if a preview's size or weight
+is wrong.
 
 **For a new format:** copy `github.html`, set its sizes on `:root` (`--left`, `--tag`, `--roles`, `--site`, `--motto`) and
 the motif position in `drawSignal`, size the type for how wide the image is shown, and add a line to `render.sh`.

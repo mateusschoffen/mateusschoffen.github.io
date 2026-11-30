@@ -11,7 +11,7 @@ Plain HTML and CSS with no build step, served by GitHub Pages (`.nojekyll`). Lig
 | `resume.html` | Printable résumé |
 | `404.html` | Not-found page (bilingual) |
 | `styles.css`, `main.js` | Styles; theme toggle, reveal on scroll, research chart (labels follow the page language) |
-| `portrait.jpg`, `favicon.svg`, `og.jpg` | Images; `og.jpg` is the link preview |
+| `portrait.jpg`, `favicon.svg`, `og.jpg`, `og-fr.jpg` | Images; `og.jpg` / `og-fr.jpg` are the link previews (EN / FR) |
 | `robots.txt`, `sitemap.xml` | Search engines |
 | `scripts/check_site.py` | Pre-publish checks, run in CI |
 
@@ -35,4 +35,4 @@ noisy EEG-like channels merge into one clean line. Images and the site share one
 
 **Everything about making images is in [brand/README.md](brand/README.md):** palette, type, the pulse mark, the
 converging-signal motif, safe zones, formats, a brief to paste into AI tools and a checklist. `sh brand/render.sh`
-re-renders the LinkedIn cover, the GitHub banner and `og.png` at 2x.
+re-renders the LinkedIn cover, the GitHub banner and both link previews.
