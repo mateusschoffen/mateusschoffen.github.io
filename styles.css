@@ -73,6 +73,8 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  /* The hero glow overflows sideways on purpose; clip it at the screen edge so phones never scroll sideways. */
+  overflow-x: clip;
 }
 
 body {
@@ -578,10 +580,11 @@ h1 {
   }
 }
 
-.tile.feature h3 {
+.tile.feature h2 {
   font-size: 22px;
   margin: 0 0 8px;
   line-height: 1.2;
+  font-weight: 600;
 }
 
 .now-list {

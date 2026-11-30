@@ -6,6 +6,7 @@
 - no duplicate ids
 - the English and French pages stay structurally identical (same ids, same sections, same outside links)
 - hreflang alternates, and the og:image size matches the declared size
+- shared pages have a meta description of at most 160 characters and a link preview (og tags)
 - every sitemap URL maps to a file
 """
 
@@ -23,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://mateusschoffen.github.io/"
 PAGES = ["index.html", "fr/index.html", "resume.html", "404.html"]
 TWINS = ("index.html", "fr/index.html")
+SHARED = ("index.html", "fr/index.html", "resume.html")  # pages people share: need a description and a preview
 STRUCTURE_TAGS = ("section", "article", "li", "a", "img", "tr", "figure", "h2", "h3")
 
 
@@ -43,8 +45,8 @@ class Page(HTMLParser):
         for key in ("href", "src"):
             if key in a:
                 self.refs.append(a[key])
-        if tag == "meta" and "property" in a:
-            self.meta[a["property"]] = a.get("content", "")
+        if tag == "meta" and ("property" in a or "name" in a):
+            self.meta[a.get("property") or a["name"]] = a.get("content", "")
         if tag == "link" and a.get("rel") == "alternate" and "hreflang" in a:
             self.hreflang[a["hreflang"]] = a["href"]
 
@@ -117,11 +119,14 @@ def main() -> int:
     if outside[0] != outside[1]:
         errors.append(f"EN/FR outside links differ: {sorted(outside[0] ^ outside[1])}")
 
-    for rel in TWINS:
+    for rel in SHARED:
         page = pages[rel]
-        for lang in ("en", "fr", "x-default"):
-            if lang not in page.hreflang:
-                errors.append(f"{rel}: missing hreflang={lang}")
+        description = page.meta.get("description", "")
+        if not 50 <= len(description) <= 160:
+            errors.append(f"{rel}: meta description is {len(description)} characters; search results cut it after ~160")
+        for prop in ("og:title", "og:description", "og:image", "og:image:alt"):
+            if not page.meta.get(prop):
+                errors.append(f"{rel}: missing {prop}, so shared links show no preview")
         og = page.meta.get("og:image", "")
         target = resolve(rel, og)
         if target is None or not target.is_file():
@@ -133,6 +138,12 @@ def main() -> int:
                 errors.append(f"{rel}: og:image is {actual}, declared {declared}")
             if target.stat().st_size > 300_000:
                 errors.append(f"{rel}: og:image is {target.stat().st_size // 1000} KB; WhatsApp skips previews over ~300 KB")
+
+    for rel in TWINS:
+        page = pages[rel]
+        for lang in ("en", "fr", "x-default"):
+            if lang not in page.hreflang:
+                errors.append(f"{rel}: missing hreflang={lang}")
 
     for loc in re.findall(r"<loc>([^<]+)</loc>", (ROOT / "sitemap.xml").read_text(encoding="utf-8")):
         target = resolve("index.html", loc)
