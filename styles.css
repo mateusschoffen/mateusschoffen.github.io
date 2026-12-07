@@ -1349,3 +1349,12 @@ footer .wrap {
     font-size: 11px;
   }
 }
+
+/* R&D projects under the iTec/FURG role, and the link to the certificates page */
+.timeline .list.rd {
+  margin-top: 12px;
+}
+.card .more {
+  margin: 12px 0 0;
+  font-weight: 600;
+}

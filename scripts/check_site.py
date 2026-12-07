@@ -22,9 +22,9 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://mateusschoffen.github.io/"
-PAGES = ["index.html", "fr/index.html", "resume.html", "404.html"]
+PAGES = ["index.html", "fr/index.html", "resume.html", "certificates.html", "404.html"]
 TWINS = ("index.html", "fr/index.html")
-SHARED = ("index.html", "fr/index.html", "resume.html")  # pages people share: need a description and a preview
+SHARED = ("index.html", "fr/index.html", "resume.html", "certificates.html")  # pages people share: need a description and a preview
 STRUCTURE_TAGS = ("section", "article", "li", "a", "img", "tr", "figure", "h2", "h3")
 
 
