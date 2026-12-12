@@ -1358,3 +1358,12 @@ footer .wrap {
   margin: 12px 0 0;
   font-weight: 600;
 }
+
+/* Replaces inline styles (the CSP forbids them) */
+.sprite {
+  position: absolute;
+}
+
+.viz.flush {
+  margin: 0;
+}

@@ -101,7 +101,7 @@ Break it into two lines when space allows: "Technology that works / for people."
 | --- | --- | --- | --- |
 | LinkedIn cover | `linkedin.html` | 1584×396 | `linkedin-banner.png` (rendered at 2x) |
 | GitHub profile README banner | `github.html` | 1280×360 | `github-banner.png` (2x), copied to `assets/banner.png` in the `mateusschoffen/mateusschoffen` repo |
-| Link preview (og:image) | `og.html` (English), `og.html?lang=fr` (French, for `/fr/`) | 1200×630, shown ~500px wide | `../og.png` / `../og-fr.png` (2x sources), `../og.jpg` / `../og-fr.jpg` (1x, at most 300 KB for WhatsApp) |
+| Link preview (og:image) | `og.html` (English), `og.html?lang=fr` (French, for `/fr/`) | 1200×630, shown ~500px wide | `../og.png` / `../og-fr.png` (2x sources, rendered locally and git-ignored, not committed), `../og.jpg` / `../og-fr.jpg` (1x, at most 300 KB for WhatsApp) |
 | LinkedIn post card | a page like `github.html` | 1200×1200 | PNG at 2x |
 
 ## Making the images
