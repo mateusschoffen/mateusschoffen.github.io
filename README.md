@@ -11,7 +11,9 @@ Plain HTML and CSS with no build step, served by GitHub Pages (`.nojekyll`). Lig
 | `resume.html` | Printable résumé |
 | `404.html` | Not-found page (bilingual) |
 | `styles.css`, `main.js` | Styles; theme toggle, reveal on scroll, research chart (labels follow the page language) |
-| `portrait.jpg`, `favicon.svg`, `og.jpg`, `og-fr.jpg` | Images; `og.jpg` / `og-fr.jpg` are the link previews (EN / FR) |
+| `theme.js`, `resume.js`, `resume.css`, `certificates.css`, `notfound.css` | Former inline scripts and styles, external because the CSP allows only `'self'` |
+| `fonts/` | Self-hosted woff2 (latin) for Inter, JetBrains Mono and Space Grotesk, with their OFL licenses |
+| `portrait.jpg` and `portrait.webp`, `favicon.svg`, `og.jpg`, `og-fr.jpg` | Images; `og.jpg` / `og-fr.jpg` are the link previews (EN / FR) |
 | `robots.txt`, `sitemap.xml` | Search engines |
 | `scripts/check_site.py` | Pre-publish checks, run in CI |
 

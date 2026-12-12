@@ -2,6 +2,8 @@
 <html lang="fr-CA">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Mateus Schoffen — Spécialiste en IA appliquée</title>
     <meta
@@ -26,20 +28,11 @@
     <meta name="theme-color" content="#f6faff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0a1020" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../fonts/fonts.css" />
     <link rel="stylesheet" href="../styles.css" />
-    <script>
-      document.documentElement.classList.add("js");
-      try {
-        const t = localStorage.getItem("theme");
-        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
-      } catch (e) {}
-    </script>
+    <script src="../theme.js"></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -66,7 +59,7 @@
   <body>
     <a class="skip" href="#main">Aller au contenu</a>
 
-    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+    <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
       <defs>
         <linearGradient id="signal-grad" x1="0" x2="1" y1="0" y2="0">
           <stop offset="0" stop-color="#38bdf8" />
@@ -121,7 +114,10 @@
 
           <div class="portrait-card">
             <div class="portrait-frame">
-              <img src="../portrait.jpg" alt="Portrait de Mateus Schoffen" width="340" height="340" fetchpriority="high" />
+              <picture>
+                <source srcset="../portrait.webp" type="image/webp" />
+                <img src="../portrait.jpg" alt="Portrait de Mateus Schoffen" width="340" height="340" fetchpriority="high" />
+              </picture>
             </div>
             <div class="float-chip chip-b">
               <span class="ico" aria-hidden="true">
@@ -297,7 +293,7 @@
               <p class="note">Directrice : Prof. Dr. Diana Francisca Adamatti. Article associé : <em>Análise de técnicas de aprendizado de máquina em dados de eletroencefalograma com uso de PCA</em>, ERBD 2022.</p>
             </div>
 
-            <figure class="viz" style="margin: 0">
+            <figure class="viz flush">
               <p class="viz-title">Exactitude en test selon l'algorithme et l'entrée</p>
               <p class="viz-sub">L'ACP change à peine l'exactitude. La ligne pointillée représente le hasard (50 %).</p>
               <ul class="legend" aria-label="Légende">
