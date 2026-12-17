@@ -6,12 +6,12 @@
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Mateus Schoffen — Résumé</title>
-    <meta name="description" content="Résumé of Mateus Schoffen, Applied AI specialist in Montreal, QC." />
+    <meta name="description" content="Mateus Schoffen’s résumé for software implementation, application support, IT project delivery and technical training across Ontario and Atlantic Canada." />
     <link rel="canonical" href="https://mateusschoffen.github.io/resume.html" />
     <meta property="og:type" content="profile" />
     <meta property="og:url" content="https://mateusschoffen.github.io/resume.html" />
     <meta property="og:title" content="Mateus Schoffen — Résumé" />
-    <meta property="og:description" content="Applied AI specialist in Montreal: LLM agents with guardrails and evals, an MSc in machine learning, 15 years in IT and teaching." />
+    <meta property="og:description" content="Mateus Schoffen’s résumé for software implementation, application support, IT project delivery and technical training across Ontario and Atlantic Canada." />
     <meta property="og:image" content="https://mateusschoffen.github.io/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -25,155 +25,126 @@
   </head>
   <body>
     <div class="bar">
-      <a href="./">← Portfolio</a>
+      <a href="./">Portfolio</a>
       <button type="button" id="print">Save as PDF</button>
     </div>
 
     <main class="page">
       <header>
         <h1><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#rg)"/><path d="M5 18h4l2.2-6 3.3 11 2.8-8.5 1.7 3.5H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Mateus Schoffen</h1>
-        <p class="title">Applied AI Specialist · LLM Agents · AI Delivery</p>
+        <p class="title">Software Implementation &amp; Application Support</p>
         <ul class="contact">
-          <li>Montreal, QC, Canada</li>
+          <li>Montreal, QC</li>
           <li><a href="mailto:mateus.schoffen@gmail.com">mateus.schoffen@gmail.com</a></li>
           <li><a href="https://www.linkedin.com/in/mateus-schoffen">linkedin.com/in/mateus-schoffen</a></li>
-          <li><a href="https://github.com/mateusschoffen">github.com/mateusschoffen</a></li>
+          <li><a href="https://mateusschoffen.github.io/">mateusschoffen.github.io</a></li>
         </ul>
       </header>
 
-      <h2>Summary</h2>
-      <p>
-        Applied AI specialist with an MSc in Computational Modeling (dissertation in machine learning on EEG
-        brain-activity data) and 15 years in technology across IT support, Python development, research,
-        R&amp;D project management and university teaching. I design and ship LLM agents with tool
-        use and production guardrails, and I build software with AI coding agents under CI quality gates. I've led cross-functional
-        R&amp;D teams with Scrum on projects of up to R$1.7M, and I teach computer science at university level.
-      </p>
+      <nav class="downloads" aria-label="Download a role-specific résumé">
+        <h2>Download a one-page résumé</h2>
+        <a href="Mateus-Schoffen-Application-Support.pdf" download>Application support (PDF)</a>
+        <a href="Mateus-Schoffen-Implementation.pdf" download>Implementation &amp; projects (PDF)</a>
+        <a href="Mateus-Schoffen-Technical-Training.pdf" download>Technical training (PDF)</a>
+      </nav>
 
-      <h2>Selected AI work</h2>
-      <div class="job">
-        <div class="job-head"><b>AI change-request assistant, BooPixel client portal</b><span>2026</span></div>
-        <ul class="b">
-          <li>Designed and shipped a Claude agent (Managed Agents, three custom tools) that turns non-technical client requests into scoped, quoted and payable change requests.</li>
-          <li>Kept business-critical logic out of the model: the agent estimates hours, and a deterministic function sets price and delivery date. Client identity comes from the session, never from tool input.</li>
-          <li>Made tool calls idempotent (keyed by tool-use ID, under a lock and a DB transaction). Required explicit client confirmation before side effects. Added a spend cap per session, hourly rate limits and an audit trail.</li>
-          <li>Covered the conversation flow with deterministic tests through a scripted model gateway. Released in v0.8.0 behind a feature flag. Stack: Laravel 13, Filament 5, MySQL, Pest.</li>
-        </ul>
-      </div>
-      <div class="job">
-        <div class="job-head"><b>Guarded quote agent, open source</b><span>2026</span></div>
-        <ul class="b">
-          <li>Built a public Claude agent with server-side guardrails (code-owned pricing, unforgeable client confirmation, idempotent tool calls) plus 70+ offline tests in CI: github.com/mateusschoffen/guarded-quote-agent.</li>
-          <li>Designed an evaluation suite of 12 adversarial and multilingual scenarios with deterministic graders (pricing integrity, confirmation, prompt injection and leaks, scope, language) and a guardrail-block metric.</li>
-        </ul>
-      </div>
-      <div class="job">
-        <div class="job-head"><b>AI-native engineering workflow</b><span>2026</span></div>
-        <ul class="b">
-          <li>Build products with AI coding agents (Claude Code) under team-grade guardrails: issue → branch → pull request, Conventional Commits, CI quality gates (ruff, mypy, pytest, Vitest, Pest), Trivy and Dependabot, and AI-assisted code review on pull requests.</li>
-          <li>Products: Claimwork (Django, expense reconciliation for FedDev Ontario funding recipients), <a href="https://dimensiona.mtlab.app" rel="noopener">Dimensiona</a> (React + TypeScript equipment-sizing simulator) and the BooPixel client portal (Laravel).</li>
-        </ul>
-      </div>
+      <h2>Profile</h2>
+      <p>I bring 15 years in IT across Brazil and Canada. I’ve coordinated system rollouts for municipal services, resolved Level 2 ERP issues and led R&amp;D projects in robotics. My work in Montreal includes technical support for staff and students and the administration of international exams.</p>
+      <p><strong>Full-time availability.</strong> Authorized to work in Canada without sponsorship. Open to remote work in Canada or relocation to Ontario or Atlantic Canada with an offer. Start date by agreement.</p>
 
-      <h2>Research</h2>
-      <div class="job">
-        <div class="job-head"><b>MSc dissertation: Machine learning with PCA on brain-activity (EEG) data</b><span>2022</span></div>
-        <p class="org">FURG, advisor Prof. Dr. Diana F. Adamatti · paper at ERBD 2022</p>
-        <ul class="b">
-          <li>Compared 8 algorithms (KNN, SVM, Random Forest, Naive Bayes, J48, Logistic Regression, MLP, k-means) on 30,013 EEG recordings (math vs relax), on raw data and after PCA to 5 and 30 components. Python, scikit-learn, pandas.</li>
-          <li>Showed that PCA cut the input from 512 features to 5 (−99%) with accuracy within a few points of raw data (best: Random Forest, 61.85%), and reported the modest overall accuracy as a finding.</li>
-        </ul>
-      </div>
-      <div class="job">
-        <div class="job-head"><b>COVID-19 data platform</b><span>2020</span></div>
-        <p class="org">FURG, Center for Computational Sciences, with Rio Grande City Hall</p>
-        <ul class="b">
-          <li>Worked on a public platform that analysed and published COVID-19 data for Rio Grande do Sul (React, Node.js, APIs).</li>
-        </ul>
-      </div>
+      <h2>Technical skills</h2>
+      <p>Application support, ERP troubleshooting, software deployment, user training, technical documentation, network maintenance, Scrum, Jira, Python, SQL, MySQL, REST APIs, Git and automated testing.</p>
 
-      <h2>Experience</h2>
+      <h2>IT support &amp; project delivery</h2>
       <div class="job">
-        <div class="job-head"><b>Founder</b><span>Oct 2017 – Present</span></div>
-        <p class="org">BooPixel, web agency and website platform, Brazil (remote)</p>
-        <ul class="b">
-          <li>Built the client portal and its AI assistant in the agency's Laravel back office (v0.8.0), using AI coding agents with CI quality gates and code review.</li>
-          <li>Ran SEO, paid ads (Google, Meta) and data-driven lead generation and retention for clients.</li>
-        </ul>
-      </div>
-      <div class="job">
-        <div class="job-head"><b>Administrative Assistant, Test Centre</b><span>Jan 2025 – Present</span></div>
+        <div class="job-head"><b>IT Support Technician</b><span>Oct 2023 - May 2024</span></div>
         <p class="org">ILSC Education Group, Montreal, QC</p>
         <ul class="b">
-          <li>Administer and supervise international exams (IELTS, CELPIP, PSI). Certified invigilator and supervisor (British Council, Paragon) and trained PSI Test Centre Administrator.</li>
+          <li>Resolved hardware, software and network issues for students and staff across departments at a language school in Montreal.</li>
+          <li>Maintained the network and performed preventive maintenance on equipment used by staff and students.</li>
         </ul>
       </div>
       <div class="job">
-        <div class="job-head"><b>University Professor</b><span>Sep 2021 – Present</span></div>
-        <p class="org">Centro Educacional Unintese, Montreal, QC (online)</p>
+        <div class="job-head"><b>Project Manager &amp; Scrum Master</b><span>Nov 2021 - May 2024</span></div>
+        <p class="org">iTec/FURG, EMBRAPII Robotics and Automation, Brazil</p>
         <ul class="b">
-          <li>Teach Analysis of Algorithms, Data Structures and Programming Paradigms, and write the course material. Lecturer and tutor since Sep 2021; full-time professor since Jun 2024.</li>
+          <li>Led multidisciplinary teams on industrial R&amp;D projects lasting 6 to 22 months. Ran milestone reviews with an industry partner for an elevator rescue system and its monitoring app.</li>
+          <li>Managed Smart Vout through delivery of two models for analysing consumption patterns and recommending actions. Worked with BI analysts to improve internal systems.</li>
         </ul>
       </div>
       <div class="job">
-        <div class="job-head"><b>Project Manager &amp; Scrum Master</b><span>Nov 2021 – May 2024</span></div>
-        <p class="org">iTec/FURG, EMBRAPII unit for Robotic Systems and Automation, Rio Grande, Brazil</p>
-        <ul class="b">
-          <li>Led cross-functional R&amp;D teams on industry innovation projects worth up to R$1.7M.</li>
-          <li>Delivered with Scrum on 6 to 22-month timelines, and worked with BI analysts to improve internal system performance.</li>
-          <li>Project manager of REPENSE: its Ecomachine back-end code was registered as software at Brazil's INPI (2024), with me as a co-author.</li>
-        </ul>
-      </div>
-      <div class="job">
-        <div class="job-head"><b>IT Support Technician</b><span>Oct 2023 – May 2024</span></div>
-        <p class="org">ILSC Education Group, Montreal, QC</p>
-        <ul class="b">
-          <li>Resolved hardware, software and network issues across departments, and improved system performance through preventive maintenance.</li>
-        </ul>
-      </div>
-      <div class="job">
-        <div class="job-head"><b>Python Developer (Junior)</b><span>Mar 2021 – Oct 2021</span></div>
+        <div class="job-head"><b>Junior Python Developer</b><span>Mar 2021 - Oct 2021</span></div>
         <p class="org">NL Informática, Brazil</p>
         <ul class="b">
-          <li>Improved ERP data accuracy by 20% and cut bug response time by 40%. Wrote unit tests and technical documentation.</li>
+          <li>Provided Level 2 application support for CAKE ERP. Investigated defects, implemented Python fixes and wrote unit tests to check the changes.</li>
+          <li>Documented application behaviour and fixes for the technical team.</li>
         </ul>
       </div>
       <div class="job">
-        <div class="job-head"><b>Tutor, Data Science Specialization</b><span>2020 – 2021</span></div>
-        <p class="org">FURG, Center for Computational Sciences (C3), Brazil</p>
-      </div>
-      <div class="job">
-        <div class="job-head"><b>IT Support Coordinator</b><span>Apr 2016 – Aug 2021</span></div>
+        <div class="job-head"><b>IT Support Coordinator</b><span>Apr 2016 - Aug 2021</span></div>
         <p class="org">Guarani das Missões City Hall, Brazil</p>
         <ul class="b">
-          <li>Managed municipal IT for schools, health centres and government buildings: system rollouts, infrastructure and the team.</li>
+          <li>Coordinated software rollouts and IT support for municipal schools, health centres and government offices.</li>
+          <li>Managed the IT team, network infrastructure and municipal website.</li>
         </ul>
       </div>
       <div class="job">
-        <div class="job-head"><b>IT Technician, Grupo Lunkes (2014 – 2016) and DComp (Dhein &amp; Filhos, 2011 – 2014), Brazil</b><span>Dec 2011 – Apr 2016</span></div>
+        <div class="job-head"><b>IT Technician</b><span>Dec 2011 - Apr 2016</span></div>
+        <p class="org">Grupo Lunkes and DComp, Brazil</p>
+        <ul class="b">
+          <li>Provided help desk and business application support, maintained computers and worked with servers and networks.</li>
+        </ul>
       </div>
 
-      <h2>Skills</h2>
-      <div class="skills">
-        <div><b>AI / ML:</b> LLM agents, tool use / function calling, prompt design, guardrails, Claude API, AI coding agents, scikit-learn, pandas, deep learning for computer vision</div>
-        <div><b>Engineering:</b> Python, Django, PHP / Laravel, TypeScript / React, SQL / MySQL, REST APIs, Docker, GitHub Actions, AWS Lambda (SAM), Git</div>
-        <div><b>Delivery:</b> Scrum, agile project management, Jira, stakeholder management, Six Sigma White Belt</div>
-        <div><b>Languages:</b> Portuguese (native), English (professional), Spanish (limited), French (basic, learning)</div>
+      <h2 class="next-page">Current roles</h2>
+      <div class="job">
+        <div class="job-head"><b>Administrative Assistant, Test Centre</b><span>Jan 2025 - Present</span></div>
+        <p class="org">ILSC Education Group, Montreal, QC</p>
+        <ul class="b">
+          <li>Administer IELTS, CELPIP and PSI exams. Guide candidates through test procedures and supervise sessions under the requirements of each provider.</li>
+          <li>Certified as an invigilator and supervisor through the British Council and Paragon. Trained as a PSI Test Centre Administrator.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head"><b>University Professor, previously Lecturer &amp; Tutor</b><span>Sep 2021 - Present</span></div>
+        <p class="org">Centro Educacional Unintese, online</p>
+        <ul class="b">
+          <li>Develop course materials and teach algorithms, data structures and programming paradigms. Progressed from lecturer and tutor to professor in June 2024.</li>
+          <li>Taught object-oriented programming in English using Java in an online classroom.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head"><b>Founder</b><span>Oct 2017 - Present</span></div>
+        <p class="org">BooPixel, Brazil (remote)</p>
+        <ul class="b">
+          <li>Built a Laravel and MySQL portal where clients can review plans, payments and website change requests.</li>
+          <li>Developed an optional AI assistant that estimates work from a client request. The server calculates the price and requires client confirmation. The feature is disabled pending launch.</li>
+        </ul>
       </div>
 
-      <h2>Education &amp; certifications</h2>
+      <h2>Selected projects &amp; training</h2>
       <div class="skills">
-        <div><b>MSc, Computational Modeling</b>, Universidade Federal do Rio Grande (FURG), 2019 – 2022. Dissertation: machine learning with PCA on EEG data</div>
-        <div><b>BSc, Information Systems</b>, Universidade Regional Integrada (URI), 2011 – 2017</div>
-        <div><b>AEC, Digital Marketing Specialist</b>, Greystone College, Montreal, 2023 – 2024</div>
-        <div>NVIDIA DLI: Fundamentals of Deep Learning for Computer Vision, and Accelerated Computing with CUDA C/C++ (2019) · Santander Data Masters, Data Engineering (2020) · CertiProf Scrum Foundation Professional (2020) · Six Sigma White Belt</div>
+        <p><b>Industrial research.</b> Managed REPENSE and co-authored the Ecomachine back-end software registered with Brazil’s National Institute of Industrial Property in 2024.</p>
+        <p><b>Applied AI.</b> Built an <a href="https://github.com/mateusschoffen/guarded-quote-agent">open-source quoting assistant</a> using fictional client data. Created over 70 offline tests and designed 12 evaluation scenarios for pricing, confirmation and language handling.</p>
+        <p><b>Workshops and mentoring.</b> Led a practical AI workshop for non-technical audiences, taught introductory coding and digital literacy, and mentored teams at 10 hackathons. Won the Allyship challenge at #TogetherVsVirus Canada in 2020.</p>
       </div>
-
-      <h2>Awards</h2>
+      <div class="job">
+        <div class="job-head"><b>Tutor, Data Science Specialization</b><span>2020 - 2021</span></div>
+        <p class="org">Federal University of Rio Grande (FURG), Brazil</p>
+        <ul class="b">
+          <li>Supported graduate students in the Data Science specialization and helped organize Pré-C3, an outreach program on computational thinking and competitive programming.</li>
+        </ul>
+      </div>
+      <h2>Education &amp; credentials</h2>
       <div class="skills">
-        <div>Hackathon winner, #TogetherVsVirus Canada (Allyship, 2020) · Mentor at 10 hackathons (TOHacks, Climathon, LIODS CNJ, Conservathon, Eurekathon and others) · Community Recognition, Greystone College · Silicon Valley innovation mission (Google, IBM, Stanford, 2018)</div>
+        <div><b>MSc in Computational Modeling</b>, Federal University of Rio Grande, Brazil, 2022. Researched machine learning on EEG signals.</div>
+        <div><b>BSc in Information Systems</b>, Universidade Regional Integrada, Brazil, 2017.</div>
+        <div><b>AEC, Digital Marketing Specialist</b>, Greystone College, Montreal, 2024.</div>
+        <div>Scrum Foundation Professional Certificate, CertiProf (2020) · Six Sigma White Belt · <a href="certificates.html">All credentials</a></div>
       </div>
+      <h2>Languages</h2>
+      <p>English (professional), Portuguese (native), Spanish (limited), French (beginner).</p>
     </main>
-      <script src="resume.js" defer></script>
+    <script src="resume.js" defer></script>
   </body>
 </html>

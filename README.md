@@ -1,6 +1,6 @@
 # mateusschoffen.github.io
 
-Portfolio of **Mateus Schoffen**, Applied AI Specialist in Montreal: https://mateusschoffen.github.io/
+Portfolio of **Mateus Schoffen**, software implementation, application support and technical training in Canada: https://mateusschoffen.github.io/
 
 Plain HTML and CSS with no build step, served by GitHub Pages (`.nojekyll`). Light and dark themes; the résumé page
 (`resume.html`) prints to a clean PDF from the browser.
@@ -8,7 +8,7 @@ Plain HTML and CSS with no build step, served by GitHub Pages (`.nojekyll`). Lig
 | File | Purpose |
 |---|---|
 | `index.html`, `fr/index.html` | Portfolio in English and Québec French (same structure, translated text) |
-| `resume.html` | Printable résumé |
+| `resume.html` | Printable résumé and links to the three role-specific PDFs |
 | `404.html` | Not-found page (bilingual) |
 | `styles.css`, `main.js` | Styles; theme toggle, reveal on scroll, research chart (labels follow the page language) |
 | `theme.js`, `resume.js`, `resume.css`, `certificates.css`, `notfound.css` | Former inline scripts and styles, external because the CSP allows only `'self'` |
