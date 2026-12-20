@@ -52,6 +52,49 @@
     });
   }
 
+  // Highlight the section in view in the header links (and keep it visible in the scrollable mobile row)
+  var navRow = document.querySelector(".nav-links");
+  var navLinks = navRow ? navRow.querySelectorAll('a[href^="#"]') : [];
+  if (navLinks.length && "IntersectionObserver" in window) {
+    var byId = {};
+    navLinks.forEach(function (a) {
+      byId[a.getAttribute("href").slice(1)] = a;
+    });
+    var setCurrent = function (id) {
+      navLinks.forEach(function (a) {
+        if (a === byId[id]) a.setAttribute("aria-current", "true");
+        else a.removeAttribute("aria-current");
+      });
+      var link = byId[id];
+      if (link && navRow.scrollWidth > navRow.clientWidth) {
+        var left = link.offsetLeft - (navRow.clientWidth - link.offsetWidth) / 2;
+        navRow.scrollTo({ left: Math.max(0, left), behavior: "smooth" });
+      }
+    };
+    var spy = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) setCurrent(entry.target.id);
+        });
+      },
+      // A section counts as current while it crosses a band just under the header
+      { rootMargin: "-30% 0px -60% 0px" }
+    );
+    Object.keys(byId).forEach(function (id) {
+      var section = document.getElementById(id);
+      if (section) spy.observe(section);
+    });
+    var top = document.getElementById("top");
+    if (top) {
+      new IntersectionObserver(
+        function (entries) {
+          if (entries[0].isIntersecting) setCurrent(null);
+        },
+        { rootMargin: "-30% 0px -60% 0px" }
+      ).observe(top);
+    }
+  }
+
   // Research chart: dot plot of test accuracy (dissertation, Table 1)
   var host = document.getElementById("eeg-chart");
   var tip = document.getElementById("eeg-tip");
