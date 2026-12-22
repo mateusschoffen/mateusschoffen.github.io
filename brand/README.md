@@ -58,7 +58,7 @@ leave them as they are.
 
 | Font | Weight | Use |
 | --- | --- | --- |
-| Space Grotesk | 700, letter-spacing `-0.035em`, line-height ~1.02 | headlines and taglines |
+| Space Grotesk | 700, letter-spacing `-0.025em` to `-0.035em`, line-height: see Spacing | headlines and taglines |
 | Inter | 500 / 600 | roles, sentences |
 | JetBrains Mono | 500 | URL, motto, small labels |
 
@@ -66,6 +66,27 @@ All three come from Google Fonts.
 
 **The tagline treatment:** "**Technology**" in deep blue, "that works" in ink, "**for people.**" in sky blue.
 Break it into two lines when space allows: "Technology that works / for people."
+
+## Spacing
+
+Lines that sit too close are the first thing people notice. Set the line-height by how many lines the text has:
+
+| Text | Line-height |
+| --- | --- |
+| One-line headline or big number | 1.0 to 1.05 |
+| Headline with two or more lines | 1.14 at 100px, 1.18 at 74px; never under 1.14 |
+| Sentences and lists | 1.4 to 1.5 |
+
+The banner tagline is the one exception. It keeps 1.02, because its two lines are fixed and don't touch. Portuguese
+and French need the extra room: accents (Ã, É) reach up into the line above.
+
+For post cards and carousels, 1080px wide:
+
+- **Margins:** 96px on every side. Everything aligns left on the same edge.
+- **Gaps:** multiples of 8. About 40px from a headline to its text, and 56px or more between groups. The space inside a
+  group is always smaller than the space around it.
+- **Line breaks:** no single word alone on the last line. Keep a number with its word ("R$ 400", "14 vendas").
+- **Page number:** leave it out on Instagram, which already shows "1/5" in the top-right corner.
 
 ## Elements
 
@@ -126,7 +147,8 @@ Paste this when asking an AI tool for a new image:
 > background #f7fbff→#e1efff, ink #0f1b2d, deep blue #1d6fd6, sky #2a9df4, royal #2563eb. Fonts: Space Grotesk
 > 700 for headlines, Inter 500/600 for text, JetBrains Mono for small labels. Signature motif: several thin noisy
 > lines (like EEG channels) that calm down and merge into one clean line ending in a blue dot. Minimal: at most 3
-> text elements, lots of empty space, no stock photos, no text that is too small at the size people see it.
+> text elements, lots of empty space, no stock photos, no text that is too small at the size people see it. Headlines with
+> two or more lines use line-height 1.14 or more; sentences use 1.4 to 1.5.
 > Follow brand/README.md in github.com/mateusschoffen/mateusschoffen.github.io.
 
 ## Checklist before publishing
@@ -135,5 +157,6 @@ Paste this when asking an AI tool for a new image:
 - [ ] At most 3 text elements, and the motif is there
 - [ ] Readable at the size people see it (shrunk preview checked)
 - [ ] Safe zones clear (profile photo, edit buttons)
+- [ ] No lines touching or too close, and no word alone on the last line
 - [ ] Rendered at 2x; og image at most 300 KB
 - [ ] Claims are true and match the site
