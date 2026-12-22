@@ -5,7 +5,7 @@ creating a new image, by hand or with an AI tool, so everything keeps looking li
 
 ## The idea
 
-**Technology that works for people.** Fourteen years of IT project delivery, applied AI and teaching, all aimed at
+**Technology that works for people.** Fifteen years of IT project delivery, applied AI and teaching, all aimed at
 people getting more out of technology.
 
 **keep it simple.** The working motto. It is shown quietly, never shouted.
