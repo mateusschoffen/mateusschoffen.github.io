@@ -1,6 +1,6 @@
 # mateusschoffen.github.io
 
-Portfolio of **Mateus Schoffen**, software implementation, application support and technical training in Canada: https://mateusschoffen.github.io/
+Portfolio of **Mateus Schoffen**, Application Support · Software Implementation in Canada: https://mateusschoffen.github.io/
 
 Plain HTML and CSS with no build step, served by GitHub Pages (`.nojekyll`). Light and dark themes; the résumé page
 (`resume.html`) prints to a clean PDF from the browser.

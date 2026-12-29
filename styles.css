@@ -1655,3 +1655,6 @@ footer .wrap {
 .viz.flush {
   margin: 0;
 }
+
+#work .grid-2 + .section-head { margin-top: var(--s-8); }
+#work article[id] { scroll-margin-top: calc(var(--header-h) + var(--s-5)); }

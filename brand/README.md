@@ -1,12 +1,12 @@
 # Brand guide
 
-How the images for Mateus Schoffen's personal brand are made: banners, link previews, post cards. Read this before
-creating a new image, by hand or with an AI tool, so everything keeps looking like one person.
+**Application Support · Software Implementation**  
+**Soutien applicatif · Implantation de logiciels**  
+**Suporte a aplicações · Implantação de software**
 
 ## The idea
 
-**Technology that works for people.** Fifteen years of IT project delivery, applied AI and teaching, all aimed at
-people getting more out of technology.
+**Technology that works for people.** I help teams adopt software, investigate problems and write instructions that another person can follow. My IT experience dates back to 2011.
 
 **keep it simple.** The working motto. It is shown quietly, never shouted.
 
@@ -15,14 +15,17 @@ calm down and merge into one clean line. Complex in, simple out. This is the sig
 research (PCA on EEG, reducing many channels to what matters) to the guarded LLM agents (messy requests in, checked
 decisions out).
 
-| Pillar | Use these words |
-| --- | --- |
-| IT project delivery | "IT project delivery" |
-| Applied AI | "Applied AI", "LLM agents" |
-| Teaching | "Teaching", "University professor" |
-| Hackathons | "Hackathons", "Hackathon mentor" |
+## Message by audience
 
-Place: Montréal, QC. Languages: English first, French versions for Québec. Site: `mateusschoffen.github.io`.
+| Audience | Lead with | Evidence |
+| --- | --- | --- |
+| Support teams | Application support | Lab accessibility, ERP troubleshooting and technician handoffs |
+| Implementation teams | Software implementation | A shared exam calendar, three staff views and spreadsheet checks |
+| Training teams | Technical training · Software adoption | A setup guide and practical programming classes |
+
+Use English for the [portfolio](https://mateusschoffen.github.io/), Canadian French for [its translation](https://mateusschoffen.github.io/fr/) and Portuguese or English for the [Campus](https://mateusschoffen.com/). The Campus is the place for teaching and personal writing. BooPixel is a separate business. Describe its portal as an engineering example when relevant. Use the [résumé](https://mateusschoffen.github.io/resume.html) for work history.
+
+Lead with the user’s problem, explain the decision and show how to check the result. Label fictional data and distinguish an example from a measured outcome. For research, teaching, AI and hackathons, give the specific contribution. Use only public or fictional examples.
 
 ## Voice
 
@@ -38,21 +41,16 @@ Light blue is the personal brand color, used for images and for the website alik
 | --- | --- | --- |
 | Background | `#f7fbff` → `#eef6fe` → `#e1efff` | 115° linear gradient |
 | Ink (headlines) | `#0f1b2d` | main text |
-| Deep blue | `#1d6fd6` | the word "Technology" |
-| Sky blue | `#2a9df4` | "for people." |
+| Deep blue | `#1d64c8` | "Technology" and "for people." |
+| Sky blue | `#2a9df4` | decorative details |
 | Royal blue | `#2563eb` | the end of the signal, the end dot, gradient ends |
 | Cyan | `#38bdf8` | gradient starts, small accents |
 | Body text | `#2b4766` | role lines, sub-text |
 | Quiet text | `#2f5680` / `#3f6189` | motto, URL |
-| Separators | `#8fb0d4` | the `·` between roles |
+| Separators | `#3f6189` | the `·` between roles |
 | Dot grid | `rgb(37 99 235 / .10)`, 1.3px dots every 24px | fades out from the left |
 
-**On the website** the same blues are tokens in `styles.css`. In the light theme, links and labels use
-`#1d64c8`, gradient text runs `#1d6fd6` → `#1a8be0`, and the main button runs `#1d6fd6` → `#2563eb`. The dark theme
-(navy `#0a1020`) uses `#38bdf8` / `#7cc4fb` / `#60a5fa`. Each text color passes WCAG AA (4.5:1) on its background,
-and gradient text passes 3:1 for large type. Pure sky `#2a9df4` is too light for text on white, so it goes only in
-images, large headlines and decoration. The chart's data colors (`--series-*`) are a separate, colorblind-checked set:
-leave them as they are.
+The deep blue has contrast ratios of 5.45, 5.19 and 4.85 against the three background stops. Reserve sky and cyan for decoration. The website has its own light and dark palettes in styles.css. Test both separately.
 
 ## Type
 
@@ -62,9 +60,9 @@ leave them as they are.
 | Inter | 500 / 600 | roles, sentences |
 | JetBrains Mono | 500 | URL, motto, small labels |
 
-All three come from Google Fonts.
+The templates load all three locally from ../fonts/fonts.css.
 
-**The tagline treatment:** "**Technology**" in deep blue, "that works" in ink, "**for people.**" in sky blue.
+**The tagline treatment:** "**Technology**" in deep blue, "that works" in ink, "**for people.**" in deep blue.
 Break it into two lines when space allows: "Technology that works / for people."
 
 ## Spacing
@@ -118,6 +116,8 @@ For post cards and carousels, 1080px wide:
 
 ## Formats
 
+[Review the covers, social cards and mobile layouts](https://mateusschoffen.github.io/brand/preview.html).
+
 | Asset | Source | Size (1x) | Shipped file |
 | --- | --- | --- | --- |
 | LinkedIn cover | `linkedin.html` | 1584×396 | `linkedin-banner.png` (rendered at 2x) |
@@ -138,18 +138,11 @@ is wrong.
 **For a new format:** copy `github.html`, set its sizes on `:root` (`--left`, `--tag`, `--roles`, `--site`, `--motto`) and
 the motif position in `drawSignal`, size the type for how wide the image is shown, and add a line to `render.sh`.
 
-## Brief for an AI tool
+## Production brief
 
-Paste this when asking an AI tool for a new image:
+Use the two specialties above in the language of the page. Keep the pulse mark, the original signal and the quiet motto. Put the site address on a separate line. Reuse the HTML templates and local typefaces so text stays exact.
 
-> Personal brand of Mateus Schoffen (Montréal; IT project delivery, applied AI, teaching, hackathons). Tagline
-> "Technology that works for people." Motto "keep it simple." shown small, in JetBrains Mono. Light-blue palette:
-> background #f7fbff→#e1efff, ink #0f1b2d, deep blue #1d6fd6, sky #2a9df4, royal #2563eb. Fonts: Space Grotesk
-> 700 for headlines, Inter 500/600 for text, JetBrains Mono for small labels. Signature motif: several thin noisy
-> lines (like EEG channels) that calm down and merge into one clean line ending in a blue dot. Minimal: at most 3
-> text elements, lots of empty space, no stock photos, no text that is too small at the size people see it. Headlines with
-> two or more lines use line-height 1.14 or more; sentences use 1.4 to 1.5.
-> Follow brand/README.md in github.com/mateusschoffen/mateusschoffen.github.io.
+Use a short description that conveys the visible promise and specialty. For example, “Technology that works for people. Application Support · Software Implementation. mateusschoffen.github.io”. Keep the French equivalent on the French page. Update Open Graph and Twitter alt text, including the résumé and certificates, when artwork changes.
 
 ## Checklist before publishing
 

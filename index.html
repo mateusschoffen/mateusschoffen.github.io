@@ -5,7 +5,7 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Mateus Schoffen — IT Implementation &amp; Application Support</title>
+    <title>Mateus Schoffen — Application Support · Software Implementation</title>
     <meta
       name="description"
       content="Mateus Schoffen in Montréal. Application support, software implementation and user training, with experience in ERP systems and Canadian exam operations."
@@ -17,12 +17,14 @@
     <link rel="alternate" hreflang="x-default" href="https://mateusschoffen.github.io/" />
     <meta property="og:type" content="profile" />
     <meta property="og:url" content="https://mateusschoffen.github.io/" />
-    <meta property="og:title" content="Mateus Schoffen — IT Implementation &amp; Application Support" />
+    <meta property="og:title" content="Mateus Schoffen — Application Support · Software Implementation" />
     <meta property="og:description" content="Mateus Schoffen in Montréal. Application support, software implementation and user training, with experience in ERP systems and Canadian exam operations." />
     <meta property="og:image" content="https://mateusschoffen.github.io/og.jpg" />
+    <meta name="twitter:image" content="https://mateusschoffen.github.io/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Technology that works for people. IT project delivery, applied AI, teaching and hackathons. mateusschoffen.github.io" />
+    <meta property="og:image:alt" content="Technology that works for people. Application Support · Software Implementation. mateusschoffen.github.io" />
+    <meta name="twitter:image:alt" content="Technology that works for people. Application Support · Software Implementation. mateusschoffen.github.io" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#f6faff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0a1020" media="(prefers-color-scheme: dark)" />
@@ -98,7 +100,7 @@
           <div>
             <span class="pill"><span class="dot" aria-hidden="true"></span>Full-time · Canada</span>
             <h1>Mateus Schoffen</h1>
-            <p class="tagline">Software implementation &amp; <span class="accent">application support</span></p>
+            <p class="tagline">Application Support · <span class="accent">Software Implementation</span></p>
             <p class="lead">I help teams adopt software and resolve technical issues. At ILSC in Montréal, I built a shared exam calendar that shows each staff member the information they need.</p>
             <p class="availability"><strong>Based in Montréal.</strong> Open to remote work in Canada or relocation with an offer, especially to Ontario or Atlantic Canada.</p>
             <div class="actions">
@@ -232,14 +234,27 @@
       <section class="wrap" id="work" aria-labelledby="work-title">
         <div class="section-head reveal">
           <div class="kicker">Selected technical projects</div>
-          <h2 id="work-title">Scheduling, client requests and testing</h2>
+          <h2 id="work-title">Two problems I solved at ILSC</h2>
         </div>
-        <div class="grid-3">
-          <article class="card reveal">
-            <h3>Exam scheduling at ILSC</h3>
-            <p class="meta-line">PHP · JavaScript · MySQL</p>
-            <p>Administrators, invigilators and examiners need different details for the same exam. I built three views of one shared calendar, added spreadsheet import and export, and documented the workflow for staff.</p>
+        <div class="grid-2">
+          <article class="card reveal" id="support-case">
+            <h3>A screen reader for the computer lab</h3>
+            <p class="meta-line">Application support · NVDA</p>
+            <p>The lab needed a screen reader and there was no local setup guide. I configured NVDA and wrote instructions so the next technician could repeat the installation.</p>
+            <p><strong>Example check.</strong> Open a sample form using the keyboard. Tab from the Name field to the Next button. Check that NVDA announces both the label and the role of each control.</p>
           </article>
+          <article class="card reveal" id="implementation-case">
+            <h3>One calendar for three teams</h3>
+            <p class="meta-line">PHP · JavaScript · MySQL</p>
+            <p>Administrators, invigilators and examiners need different details for the same exam. I built three views of a shared calendar, checked spreadsheet imports and documented the workflow for staff.</p>
+            <p><strong>Example check.</strong> Using fictional data, move session A from 9 to 10 a.m. Check all three views for one entry at the new time and none at the old time.</p>
+          </article>
+        </div>
+        <p class="related"><a href="https://labready.mateusschoffen.com/">LabReady</a> · Try the lab readiness board with fictional data. Find the room at risk for its next class and compare maintenance priorities.</p>
+        <div class="section-head reveal">
+          <h2>Other projects</h2>
+        </div>
+        <div class="grid-2">
           <article class="card reveal">
             <h3>BooPixel client portal</h3>
             <p class="meta-line">Laravel · MySQL</p>
@@ -248,7 +263,7 @@
           <article class="card reveal">
             <h3>Testing a quoting assistant</h3>
             <p class="meta-line">Open source · Python</p>
-            <p>I tested a prototype with fictional clients. More than 250 offline tests cover the workflow, and I wrote 24 evaluation scenarios for ambiguous requests, pricing and confirmations in English, French and Portuguese.</p>
+            <p>I tested a prototype with fictional clients. More than 250 offline tests cover the workflow, and I wrote 24 evaluation scenarios for ambiguous requests, pricing and confirmations in English, French and Portuguese. The model evaluation is pending.</p>
             <p class="more"><a href="https://github.com/mateusschoffen/guarded-quote-agent">Explore the project on GitHub</a></p>
           </article>
         </div>
